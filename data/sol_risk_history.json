@@ -3954,14 +3954,14 @@
   {
     "date": "2021-12-29",
     "close": 170.63,
-    "composite_score": 0.4064,
+    "composite_score": 0.4071,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7885,
+      "log_regression": 0.7905,
       "ma200_multiple": 0.0375,
       "rsi14": 0.4113,
       "vol_adj_momentum": 0.1937
@@ -4770,14 +4770,14 @@
   {
     "date": "2022-02-18",
     "close": 89.86,
-    "composite_score": 0.3197,
+    "composite_score": 0.3203,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.6553,
+      "log_regression": 0.6571,
       "ma200_multiple": 0.0018,
       "rsi14": 0.3686,
       "vol_adj_momentum": 0.0808
@@ -5730,14 +5730,14 @@
   {
     "date": "2022-04-19",
     "close": 108.51,
-    "composite_score": 0.4847,
+    "composite_score": 0.4853,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6856,
+      "log_regression": 0.6872,
       "ma200_multiple": 0.1118,
       "rsi14": 0.5169,
       "vol_adj_momentum": 0.5673
@@ -5810,14 +5810,14 @@
   {
     "date": "2022-04-24",
     "close": 99.23,
-    "composite_score": 0.4218,
+    "composite_score": 0.4223,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6222,
+      "log_regression": 0.6238,
       "ma200_multiple": 0.0884,
       "rsi14": 0.4352,
       "vol_adj_momentum": 0.4743
@@ -5842,14 +5842,14 @@
   {
     "date": "2022-04-26",
     "close": 95.7,
-    "composite_score": 0.3808,
+    "composite_score": 0.3814,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5978,
+      "log_regression": 0.5994,
       "ma200_multiple": 0.0737,
       "rsi14": 0.4068,
       "vol_adj_momentum": 0.359
@@ -5890,14 +5890,14 @@
   {
     "date": "2022-04-29",
     "close": 93.96,
-    "composite_score": 0.3328,
+    "composite_score": 0.3334,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.5742,
+      "log_regression": 0.5758,
       "ma200_multiple": 0.0654,
       "rsi14": 0.3974,
       "vol_adj_momentum": 0.1802
@@ -6050,14 +6050,14 @@
   {
     "date": "2022-05-09",
     "close": 62.16,
-    "composite_score": 0.2093,
+    "composite_score": 0.2098,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.4364,
+      "log_regression": 0.438,
       "ma200_multiple": 0.0016,
       "rsi14": 0.2541,
       "vol_adj_momentum": 0.0267
@@ -6146,14 +6146,14 @@
   {
     "date": "2022-05-15",
     "close": 58.83,
-    "composite_score": 0.2326,
+    "composite_score": 0.2332,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.4152,
+      "log_regression": 0.4168,
       "ma200_multiple": 0.0078,
       "rsi14": 0.3631,
       "vol_adj_momentum": 0.0638
@@ -6258,14 +6258,14 @@
   {
     "date": "2022-05-22",
     "close": 52.48,
-    "composite_score": 0.2297,
+    "composite_score": 0.2302,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.3908,
+      "log_regression": 0.3923,
       "ma200_multiple": 0.0154,
       "rsi14": 0.3715,
       "vol_adj_momentum": 0.0738
@@ -6674,14 +6674,14 @@
   {
     "date": "2022-06-17",
     "close": 30.71,
-    "composite_score": 0.1906,
+    "composite_score": 0.1911,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2796,
+      "log_regression": 0.2811,
       "ma200_multiple": 0.0074,
       "rsi14": 0.3555,
       "vol_adj_momentum": 0.0991
@@ -6754,14 +6754,14 @@
   {
     "date": "2022-06-22",
     "close": 34.12,
-    "composite_score": 0.2282,
+    "composite_score": 0.2287,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2907,
+      "log_regression": 0.2922,
       "ma200_multiple": 0.025,
       "rsi14": 0.4218,
       "vol_adj_momentum": 0.1791
@@ -6978,14 +6978,14 @@
   {
     "date": "2022-07-06",
     "close": 37.04,
-    "composite_score": 0.3027,
+    "composite_score": 0.3032,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.3094,
+      "log_regression": 0.3108,
       "ma200_multiple": 0.0763,
       "rsi14": 0.4985,
       "vol_adj_momentum": 0.3784
@@ -6994,14 +6994,14 @@
   {
     "date": "2022-07-07",
     "close": 38.46,
-    "composite_score": 0.3216,
+    "composite_score": 0.3221,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.3147,
+      "log_regression": 0.3161,
       "ma200_multiple": 0.079,
       "rsi14": 0.526,
       "vol_adj_momentum": 0.4325
@@ -7570,14 +7570,14 @@
   {
     "date": "2022-08-12",
     "close": 45.48,
-    "composite_score": 0.4431,
+    "composite_score": 0.4436,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3975,
+      "log_regression": 0.3989,
       "ma200_multiple": 0.1899,
       "rsi14": 0.6144,
       "vol_adj_momentum": 0.668
@@ -7826,14 +7826,14 @@
   {
     "date": "2022-08-28",
     "close": 30.44,
-    "composite_score": 0.1825,
+    "composite_score": 0.183,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2299,
+      "log_regression": 0.2313,
       "ma200_multiple": 0.0949,
       "rsi14": 0.3005,
       "vol_adj_momentum": 0.0909
@@ -7922,14 +7922,14 @@
   {
     "date": "2022-09-03",
     "close": 31.12,
-    "composite_score": 0.2027,
+    "composite_score": 0.2032,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2334,
+      "log_regression": 0.2347,
       "ma200_multiple": 0.1048,
       "rsi14": 0.3468,
       "vol_adj_momentum": 0.1273
@@ -7986,14 +7986,14 @@
   {
     "date": "2022-09-07",
     "close": 32.69,
-    "composite_score": 0.2305,
+    "composite_score": 0.231,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.252,
+      "log_regression": 0.2533,
       "ma200_multiple": 0.1293,
       "rsi14": 0.4352,
       "vol_adj_momentum": 0.1148
@@ -8194,14 +8194,14 @@
   {
     "date": "2022-09-20",
     "close": 31.41,
-    "composite_score": 0.2576,
+    "composite_score": 0.2581,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2244,
+      "log_regression": 0.2257,
       "ma200_multiple": 0.144,
       "rsi14": 0.4328,
       "vol_adj_momentum": 0.2827
@@ -8226,14 +8226,14 @@
   {
     "date": "2022-09-22",
     "close": 32.43,
-    "composite_score": 0.2836,
+    "composite_score": 0.2841,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2393,
+      "log_regression": 0.2406,
       "ma200_multiple": 0.1695,
       "rsi14": 0.4705,
       "vol_adj_momentum": 0.3169
@@ -8242,14 +8242,14 @@
   {
     "date": "2022-09-23",
     "close": 33.66,
-    "composite_score": 0.3186,
+    "composite_score": 0.319,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2623,
+      "log_regression": 0.2636,
       "ma200_multiple": 0.1977,
       "rsi14": 0.5056,
       "vol_adj_momentum": 0.3811
@@ -8338,14 +8338,14 @@
   {
     "date": "2022-09-29",
     "close": 33.93,
-    "composite_score": 0.3656,
+    "composite_score": 0.366,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2654,
+      "log_regression": 0.2667,
       "ma200_multiple": 0.2192,
       "rsi14": 0.5176,
       "vol_adj_momentum": 0.5718
@@ -8402,14 +8402,14 @@
   {
     "date": "2022-10-03",
     "close": 32.89,
-    "composite_score": 0.3467,
+    "composite_score": 0.3472,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2398,
+      "log_regression": 0.2411,
       "ma200_multiple": 0.2156,
       "rsi14": 0.4884,
       "vol_adj_momentum": 0.5561
@@ -8418,14 +8418,14 @@
   {
     "date": "2022-10-04",
     "close": 34.09,
-    "composite_score": 0.3705,
+    "composite_score": 0.3709,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2675,
+      "log_regression": 0.2688,
       "ma200_multiple": 0.2318,
       "rsi14": 0.5301,
       "vol_adj_momentum": 0.5643
@@ -8770,14 +8770,14 @@
   {
     "date": "2022-10-26",
     "close": 31.29,
-    "composite_score": 0.3086,
+    "composite_score": 0.309,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2181,
+      "log_regression": 0.2193,
       "ma200_multiple": 0.2912,
       "rsi14": 0.5247,
       "vol_adj_momentum": 0.2726
@@ -8802,14 +8802,14 @@
   {
     "date": "2022-10-28",
     "close": 32.07,
-    "composite_score": 0.3446,
+    "composite_score": 0.345,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2299,
+      "log_regression": 0.2311,
       "ma200_multiple": 0.3164,
       "rsi14": 0.5531,
       "vol_adj_momentum": 0.3721
@@ -8882,14 +8882,14 @@
   {
     "date": "2022-11-02",
     "close": 30.8,
-    "composite_score": 0.3327,
+    "composite_score": 0.3331,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2076,
+      "log_regression": 0.2088,
       "ma200_multiple": 0.3145,
       "rsi14": 0.4793,
       "vol_adj_momentum": 0.4275
@@ -8898,14 +8898,14 @@
   {
     "date": "2022-11-03",
     "close": 30.85,
-    "composite_score": 0.3187,
+    "composite_score": 0.3192,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2086,
+      "log_regression": 0.2098,
       "ma200_multiple": 0.3178,
       "rsi14": 0.4817,
       "vol_adj_momentum": 0.3497
@@ -8914,14 +8914,14 @@
   {
     "date": "2022-11-04",
     "close": 33.74,
-    "composite_score": 0.3765,
+    "composite_score": 0.3769,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2512,
+      "log_regression": 0.2525,
       "ma200_multiple": 0.3395,
       "rsi14": 0.5982,
       "vol_adj_momentum": 0.4203
@@ -9154,14 +9154,14 @@
   {
     "date": "2022-11-19",
     "close": 12.84,
-    "composite_score": 0.1238,
+    "composite_score": 0.1242,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.089,
+      "log_regression": 0.0903,
       "ma200_multiple": 0.0313,
       "rsi14": 0.2844,
       "vol_adj_momentum": 0.1396
@@ -9186,14 +9186,14 @@
   {
     "date": "2022-11-21",
     "close": 11.83,
-    "composite_score": 0.1061,
+    "composite_score": 0.1065,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.0696,
+      "log_regression": 0.0708,
       "ma200_multiple": 0.0132,
       "rsi14": 0.2707,
       "vol_adj_momentum": 0.1212
@@ -9266,14 +9266,14 @@
   {
     "date": "2022-11-26",
     "close": 14.17,
-    "composite_score": 0.1637,
+    "composite_score": 0.1642,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.1086,
+      "log_regression": 0.1098,
       "ma200_multiple": 0.0847,
       "rsi14": 0.364,
       "vol_adj_momentum": 0.1587
@@ -9378,14 +9378,14 @@
   {
     "date": "2022-12-03",
     "close": 13.29,
-    "composite_score": 0.1535,
+    "composite_score": 0.1539,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.0947,
+      "log_regression": 0.0959,
       "ma200_multiple": 0.0793,
       "rsi14": 0.362,
       "vol_adj_momentum": 0.1408
@@ -9490,14 +9490,14 @@
   {
     "date": "2022-12-10",
     "close": 13.58,
-    "composite_score": 0.1926,
+    "composite_score": 0.193,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.1021,
+      "log_regression": 0.1033,
       "ma200_multiple": 0.1056,
       "rsi14": 0.3939,
       "vol_adj_momentum": 0.2582
@@ -9506,14 +9506,14 @@
   {
     "date": "2022-12-11",
     "close": 13.42,
-    "composite_score": 0.1864,
+    "composite_score": 0.1868,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.0938,
+      "log_regression": 0.095,
       "ma200_multiple": 0.1008,
       "rsi14": 0.3865,
       "vol_adj_momentum": 0.2556
@@ -9746,14 +9746,14 @@
   {
     "date": "2022-12-26",
     "close": 11.32,
-    "composite_score": 0.1221,
+    "composite_score": 0.1225,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.0565,
+      "log_regression": 0.0576,
       "ma200_multiple": 0.0645,
       "rsi14": 0.317,
       "vol_adj_momentum": 0.1141
@@ -9938,14 +9938,14 @@
   {
     "date": "2023-01-07",
     "close": 13.1,
-    "composite_score": 0.2796,
+    "composite_score": 0.28,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.0977,
+      "log_regression": 0.0989,
       "ma200_multiple": 0.1398,
       "rsi14": 0.5592,
       "vol_adj_momentum": 0.4932
@@ -9954,14 +9954,14 @@
   {
     "date": "2023-01-08",
     "close": 14.45,
-    "composite_score": 0.3314,
+    "composite_score": 0.3318,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1396,
+      "log_regression": 0.1407,
       "ma200_multiple": 0.1646,
       "rsi14": 0.6429,
       "vol_adj_momentum": 0.5641
@@ -10034,14 +10034,14 @@
   {
     "date": "2023-01-13",
     "close": 18.29,
-    "composite_score": 0.4457,
+    "composite_score": 0.4461,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.1975,
+      "log_regression": 0.1986,
       "ma200_multiple": 0.3273,
       "rsi14": 0.785,
       "vol_adj_momentum": 0.6885
@@ -10274,14 +10274,14 @@
   {
     "date": "2023-01-28",
     "close": 24.0,
-    "composite_score": 0.4839,
+    "composite_score": 0.4843,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2209,
+      "log_regression": 0.222,
       "ma200_multiple": 0.4051,
       "rsi14": 0.6375,
       "vol_adj_momentum": 0.889
@@ -10322,14 +10322,14 @@
   {
     "date": "2023-01-31",
     "close": 23.92,
-    "composite_score": 0.474,
+    "composite_score": 0.4744,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2179,
+      "log_regression": 0.219,
       "ma200_multiple": 0.4071,
       "rsi14": 0.5948,
       "vol_adj_momentum": 0.885
@@ -10786,14 +10786,14 @@
   {
     "date": "2023-03-01",
     "close": 22.51,
-    "composite_score": 0.3539,
+    "composite_score": 0.3543,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2133,
+      "log_regression": 0.2144,
       "ma200_multiple": 0.4234,
       "rsi14": 0.4845,
       "vol_adj_momentum": 0.3826
@@ -10818,14 +10818,14 @@
   {
     "date": "2023-03-03",
     "close": 21.42,
-    "composite_score": 0.3257,
+    "composite_score": 0.3261,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2021,
+      "log_regression": 0.2032,
       "ma200_multiple": 0.4064,
       "rsi14": 0.4417,
       "vol_adj_momentum": 0.3251
@@ -10930,14 +10930,14 @@
   {
     "date": "2023-03-10",
     "close": 18.17,
-    "composite_score": 0.2602,
+    "composite_score": 0.2606,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1741,
+      "log_regression": 0.1752,
       "ma200_multiple": 0.3705,
       "rsi14": 0.3495,
       "vol_adj_momentum": 0.1837
@@ -10962,14 +10962,14 @@
   {
     "date": "2023-03-12",
     "close": 20.2,
-    "composite_score": 0.337,
+    "composite_score": 0.3374,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1949,
+      "log_regression": 0.196,
       "ma200_multiple": 0.3972,
       "rsi14": 0.462,
       "vol_adj_momentum": 0.3856
@@ -11138,14 +11138,14 @@
   {
     "date": "2023-03-23",
     "close": 22.16,
-    "composite_score": 0.3585,
+    "composite_score": 0.3589,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2178,
+      "log_regression": 0.2188,
       "ma200_multiple": 0.445,
       "rsi14": 0.5453,
       "vol_adj_momentum": 0.3099
@@ -11426,14 +11426,14 @@
   {
     "date": "2023-04-10",
     "close": 20.89,
-    "composite_score": 0.4207,
+    "composite_score": 0.421,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2025,
+      "log_regression": 0.2035,
       "ma200_multiple": 0.4532,
       "rsi14": 0.5083,
       "vol_adj_momentum": 0.6742
@@ -11906,14 +11906,14 @@
   {
     "date": "2023-05-10",
     "close": 20.91,
-    "composite_score": 0.3753,
+    "composite_score": 0.3757,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.1815,
+      "log_regression": 0.1825,
       "ma200_multiple": 0.4576,
       "rsi14": 0.4327,
       "vol_adj_momentum": 0.5543
@@ -12018,14 +12018,14 @@
   {
     "date": "2023-05-17",
     "close": 21.06,
-    "composite_score": 0.3059,
+    "composite_score": 0.3062,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1861,
+      "log_regression": 0.1871,
       "ma200_multiple": 0.4693,
       "rsi14": 0.4666,
       "vol_adj_momentum": 0.1505
@@ -12082,14 +12082,14 @@
   {
     "date": "2023-05-21",
     "close": 19.61,
-    "composite_score": 0.2905,
+    "composite_score": 0.2908,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1617,
+      "log_regression": 0.1627,
       "ma200_multiple": 0.4418,
       "rsi14": 0.3695,
       "vol_adj_momentum": 0.2475
@@ -12258,14 +12258,14 @@
   {
     "date": "2023-06-01",
     "close": 20.49,
-    "composite_score": 0.3345,
+    "composite_score": 0.3348,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1746,
+      "log_regression": 0.1756,
       "ma200_multiple": 0.4693,
       "rsi14": 0.4857,
       "vol_adj_momentum": 0.2946
@@ -12274,14 +12274,14 @@
   {
     "date": "2023-06-02",
     "close": 21.26,
-    "composite_score": 0.3679,
+    "composite_score": 0.3683,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.191,
+      "log_regression": 0.192,
       "ma200_multiple": 0.4883,
       "rsi14": 0.5471,
       "vol_adj_momentum": 0.348
@@ -12306,14 +12306,14 @@
   {
     "date": "2023-06-04",
     "close": 21.82,
-    "composite_score": 0.3929,
+    "composite_score": 0.3932,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2091,
+      "log_regression": 0.2101,
       "ma200_multiple": 0.4932,
       "rsi14": 0.587,
       "vol_adj_momentum": 0.3949
@@ -12626,14 +12626,14 @@
   {
     "date": "2023-06-24",
     "close": 16.64,
-    "composite_score": 0.2696,
+    "composite_score": 0.2699,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1069,
+      "log_regression": 0.1078,
       "ma200_multiple": 0.3607,
       "rsi14": 0.4457,
       "vol_adj_momentum": 0.2643
@@ -12642,14 +12642,14 @@
   {
     "date": "2023-06-25",
     "close": 16.96,
-    "composite_score": 0.2821,
+    "composite_score": 0.2825,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1144,
+      "log_regression": 0.1153,
       "ma200_multiple": 0.368,
       "rsi14": 0.4693,
       "vol_adj_momentum": 0.2812
@@ -12674,14 +12674,14 @@
   {
     "date": "2023-06-27",
     "close": 16.63,
-    "composite_score": 0.2548,
+    "composite_score": 0.2554,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1056,
+      "log_regression": 0.1075,
       "ma200_multiple": 0.3606,
       "rsi14": 0.4546,
       "vol_adj_momentum": 0.1836
@@ -12786,14 +12786,14 @@
   {
     "date": "2023-07-04",
     "close": 19.13,
-    "composite_score": 0.3538,
+    "composite_score": 0.3541,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.1588,
+      "log_regression": 0.1597,
       "ma200_multiple": 0.4348,
       "rsi14": 0.5892,
       "vol_adj_momentum": 0.3582
@@ -12818,14 +12818,14 @@
   {
     "date": "2023-07-06",
     "close": 19.61,
-    "composite_score": 0.3816,
+    "composite_score": 0.3819,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.167,
+      "log_regression": 0.1679,
       "ma200_multiple": 0.4453,
       "rsi14": 0.6127,
       "vol_adj_momentum": 0.4462
@@ -12882,14 +12882,14 @@
   {
     "date": "2023-07-10",
     "close": 21.3,
-    "composite_score": 0.4768,
+    "composite_score": 0.4771,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.1974,
+      "log_regression": 0.1983,
       "ma200_multiple": 0.4793,
       "rsi14": 0.663,
       "vol_adj_momentum": 0.7763
@@ -13026,14 +13026,14 @@
   {
     "date": "2023-07-19",
     "close": 26.31,
-    "composite_score": 0.5555,
+    "composite_score": 0.5558,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3057,
+      "log_regression": 0.3066,
       "ma200_multiple": 0.5312,
       "rsi14": 0.7032,
       "vol_adj_momentum": 0.8751
@@ -13042,14 +13042,14 @@
   {
     "date": "2023-07-20",
     "close": 25.38,
-    "composite_score": 0.5342,
+    "composite_score": 0.5345,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2914,
+      "log_regression": 0.2924,
       "ma200_multiple": 0.5289,
       "rsi14": 0.6431,
       "vol_adj_momentum": 0.8566
@@ -13250,14 +13250,14 @@
   {
     "date": "2023-08-02",
     "close": 23.15,
-    "composite_score": 0.4417,
+    "composite_score": 0.442,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2309,
+      "log_regression": 0.2318,
       "ma200_multiple": 0.4867,
       "rsi14": 0.4746,
       "vol_adj_momentum": 0.7213
@@ -13298,14 +13298,14 @@
   {
     "date": "2023-08-05",
     "close": 22.65,
-    "composite_score": 0.4194,
+    "composite_score": 0.4198,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2119,
+      "log_regression": 0.2128,
       "ma200_multiple": 0.4688,
       "rsi14": 0.4504,
       "vol_adj_momentum": 0.6899
@@ -13362,14 +13362,14 @@
   {
     "date": "2023-08-09",
     "close": 24.38,
-    "composite_score": 0.4661,
+    "composite_score": 0.4664,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2669,
+      "log_regression": 0.2678,
       "ma200_multiple": 0.5137,
       "rsi14": 0.5593,
       "vol_adj_momentum": 0.6618
@@ -13410,14 +13410,14 @@
   {
     "date": "2023-08-12",
     "close": 24.91,
-    "composite_score": 0.4602,
+    "composite_score": 0.4605,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2799,
+      "log_regression": 0.2808,
       "ma200_multiple": 0.5214,
       "rsi14": 0.5914,
       "vol_adj_momentum": 0.5679
@@ -13554,14 +13554,14 @@
   {
     "date": "2023-08-21",
     "close": 21.2,
-    "composite_score": 0.2779,
+    "composite_score": 0.2782,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1718,
+      "log_regression": 0.1727,
       "ma200_multiple": 0.4295,
       "rsi14": 0.3757,
       "vol_adj_momentum": 0.1763
@@ -13570,14 +13570,14 @@
   {
     "date": "2023-08-22",
     "close": 20.59,
-    "composite_score": 0.2561,
+    "composite_score": 0.2564,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1608,
+      "log_regression": 0.1617,
       "ma200_multiple": 0.4173,
       "rsi14": 0.3482,
       "vol_adj_momentum": 0.1292
@@ -13650,14 +13650,14 @@
   {
     "date": "2023-08-27",
     "close": 20.79,
-    "composite_score": 0.2597,
+    "composite_score": 0.2601,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1637,
+      "log_regression": 0.1646,
       "ma200_multiple": 0.4245,
       "rsi14": 0.4034,
       "vol_adj_momentum": 0.0782
@@ -13666,14 +13666,14 @@
   {
     "date": "2023-08-28",
     "close": 20.56,
-    "composite_score": 0.2512,
+    "composite_score": 0.2515,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.159,
+      "log_regression": 0.1599,
       "ma200_multiple": 0.4178,
       "rsi14": 0.3918,
       "vol_adj_momentum": 0.0638
@@ -13682,14 +13682,14 @@
   {
     "date": "2023-08-29",
     "close": 21.79,
-    "composite_score": 0.3053,
+    "composite_score": 0.3056,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1858,
+      "log_regression": 0.1867,
       "ma200_multiple": 0.4488,
       "rsi14": 0.4786,
       "vol_adj_momentum": 0.1616
@@ -13730,14 +13730,14 @@
   {
     "date": "2023-09-01",
     "close": 19.33,
-    "composite_score": 0.2371,
+    "composite_score": 0.2374,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.1352,
+      "log_regression": 0.1361,
       "ma200_multiple": 0.376,
       "rsi14": 0.3609,
       "vol_adj_momentum": 0.1182
@@ -13746,14 +13746,14 @@
   {
     "date": "2023-09-02",
     "close": 19.5,
-    "composite_score": 0.2516,
+    "composite_score": 0.2519,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1404,
+      "log_regression": 0.1413,
       "ma200_multiple": 0.3837,
       "rsi14": 0.3735,
       "vol_adj_momentum": 0.1592
@@ -13778,14 +13778,14 @@
   {
     "date": "2023-09-04",
     "close": 19.52,
-    "composite_score": 0.2574,
+    "composite_score": 0.2577,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1393,
+      "log_regression": 0.1402,
       "ma200_multiple": 0.3848,
       "rsi14": 0.3764,
       "vol_adj_momentum": 0.1857
@@ -13842,14 +13842,14 @@
   {
     "date": "2023-09-08",
     "close": 19.61,
-    "composite_score": 0.2443,
+    "composite_score": 0.2449,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.1397,
+      "log_regression": 0.1415,
       "ma200_multiple": 0.3897,
       "rsi14": 0.4055,
       "vol_adj_momentum": 0.0845
@@ -13890,14 +13890,14 @@
   {
     "date": "2023-09-11",
     "close": 17.72,
-    "composite_score": 0.1817,
+    "composite_score": 0.182,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.0923,
+      "log_regression": 0.0932,
       "ma200_multiple": 0.3372,
       "rsi14": 0.3112,
       "vol_adj_momentum": 0.0142
@@ -13906,14 +13906,14 @@
   {
     "date": "2023-09-12",
     "close": 17.92,
-    "composite_score": 0.1885,
+    "composite_score": 0.1891,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.0975,
+      "log_regression": 0.0993,
       "ma200_multiple": 0.3422,
       "rsi14": 0.33,
       "vol_adj_momentum": 0.0142
@@ -14002,14 +14002,14 @@
   {
     "date": "2023-09-18",
     "close": 19.64,
-    "composite_score": 0.2936,
+    "composite_score": 0.2939,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1402,
+      "log_regression": 0.1411,
       "ma200_multiple": 0.4048,
       "rsi14": 0.4874,
       "vol_adj_momentum": 0.2293
@@ -14146,14 +14146,14 @@
   {
     "date": "2023-09-27",
     "close": 19.14,
-    "composite_score": 0.2996,
+    "composite_score": 0.2999,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.1269,
+      "log_regression": 0.1277,
       "ma200_multiple": 0.3823,
       "rsi14": 0.4472,
       "vol_adj_momentum": 0.3508
@@ -14418,14 +14418,14 @@
   {
     "date": "2023-10-14",
     "close": 22.0,
-    "composite_score": 0.4421,
+    "composite_score": 0.4424,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.1905,
+      "log_regression": 0.1914,
       "ma200_multiple": 0.4724,
       "rsi14": 0.5366,
       "vol_adj_momentum": 0.75
@@ -14450,14 +14450,14 @@
   {
     "date": "2023-10-16",
     "close": 23.95,
-    "composite_score": 0.5031,
+    "composite_score": 0.5034,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2418,
+      "log_regression": 0.2427,
       "ma200_multiple": 0.5379,
       "rsi14": 0.6532,
       "vol_adj_momentum": 0.7668
@@ -14562,14 +14562,14 @@
   {
     "date": "2023-10-23",
     "close": 31.88,
-    "composite_score": 0.6289,
+    "composite_score": 0.6292,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.3892,
+      "log_regression": 0.3901,
       "ma200_multiple": 0.6031,
       "rsi14": 0.8276,
       "vol_adj_momentum": 0.882
@@ -14690,14 +14690,14 @@
   {
     "date": "2023-10-31",
     "close": 38.4,
-    "composite_score": 0.6489,
+    "composite_score": 0.6492,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.4274,
+      "log_regression": 0.4282,
       "ma200_multiple": 0.6381,
       "rsi14": 0.8191,
       "vol_adj_momentum": 0.8802
@@ -14706,14 +14706,14 @@
   {
     "date": "2023-11-01",
     "close": 41.15,
-    "composite_score": 0.6613,
+    "composite_score": 0.6616,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.4321,
+      "log_regression": 0.4329,
       "ma200_multiple": 0.6452,
       "rsi14": 0.8458,
       "vol_adj_momentum": 0.8981
@@ -14770,14 +14770,14 @@
   {
     "date": "2023-11-05",
     "close": 41.15,
-    "composite_score": 0.6442,
+    "composite_score": 0.6445,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.4315,
+      "log_regression": 0.4323,
       "ma200_multiple": 0.6413,
       "rsi14": 0.7506,
       "vol_adj_momentum": 0.9137
@@ -14834,14 +14834,14 @@
   {
     "date": "2023-11-09",
     "close": 45.29,
-    "composite_score": 0.6681,
+    "composite_score": 0.6687,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.4469,
+      "log_regression": 0.4486,
       "ma200_multiple": 0.6543,
       "rsi14": 0.8031,
       "vol_adj_momentum": 0.9376
@@ -14898,14 +14898,14 @@
   {
     "date": "2023-11-13",
     "close": 51.6,
-    "composite_score": 0.6695,
+    "composite_score": 0.6698,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.4866,
+      "log_regression": 0.4874,
       "ma200_multiple": 0.6681,
       "rsi14": 0.7221,
       "vol_adj_momentum": 0.9387
@@ -15026,14 +15026,14 @@
   {
     "date": "2023-11-21",
     "close": 51.65,
-    "composite_score": 0.6124,
+    "composite_score": 0.6127,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.4791,
+      "log_regression": 0.48,
       "ma200_multiple": 0.6536,
       "rsi14": 0.5459,
       "vol_adj_momentum": 0.8606
@@ -15106,14 +15106,14 @@
   {
     "date": "2023-11-26",
     "close": 57.57,
-    "composite_score": 0.635,
+    "composite_score": 0.6353,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.5278,
+      "log_regression": 0.5287,
       "ma200_multiple": 0.6658,
       "rsi14": 0.5951,
       "vol_adj_momentum": 0.8238
@@ -15122,14 +15122,14 @@
   {
     "date": "2023-11-27",
     "close": 55.06,
-    "composite_score": 0.6166,
+    "composite_score": 0.6168,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.5133,
+      "log_regression": 0.5141,
       "ma200_multiple": 0.6528,
       "rsi14": 0.5546,
       "vol_adj_momentum": 0.814
@@ -15266,14 +15266,14 @@
   {
     "date": "2023-12-06",
     "close": 61.85,
-    "composite_score": 0.6298,
+    "composite_score": 0.6304,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.5491,
+      "log_regression": 0.5507,
       "ma200_multiple": 0.6628,
       "rsi14": 0.6127,
       "vol_adj_momentum": 0.7469
@@ -15362,14 +15362,14 @@
   {
     "date": "2023-12-12",
     "close": 68.6,
-    "composite_score": 0.6271,
+    "composite_score": 0.6274,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.5742,
+      "log_regression": 0.5751,
       "ma200_multiple": 0.6809,
       "rsi14": 0.6013,
       "vol_adj_momentum": 0.6784
@@ -15522,14 +15522,14 @@
   {
     "date": "2023-12-22",
     "close": 97.9,
-    "composite_score": 0.744,
+    "composite_score": 0.7443,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.6583,
+      "log_regression": 0.6591,
       "ma200_multiple": 0.7559,
       "rsi14": 0.7712,
       "vol_adj_momentum": 0.8519
@@ -15618,14 +15618,14 @@
   {
     "date": "2023-12-28",
     "close": 101.8,
-    "composite_score": 0.7217,
+    "composite_score": 0.722,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.668,
+      "log_regression": 0.6688,
       "ma200_multiple": 0.7425,
       "rsi14": 0.6306,
       "vol_adj_momentum": 0.881
@@ -15650,14 +15650,14 @@
   {
     "date": "2023-12-30",
     "close": 101.9,
-    "composite_score": 0.7129,
+    "composite_score": 0.7132,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.6669,
+      "log_regression": 0.6677,
       "ma200_multiple": 0.7381,
       "rsi14": 0.6129,
       "vol_adj_momentum": 0.8618
@@ -15746,14 +15746,14 @@
   {
     "date": "2024-01-05",
     "close": 99.94,
-    "composite_score": 0.6796,
+    "composite_score": 0.6799,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.6549,
+      "log_regression": 0.6557,
       "ma200_multiple": 0.712,
       "rsi14": 0.5504,
       "vol_adj_momentum": 0.8117
@@ -16002,14 +16002,14 @@
   {
     "date": "2024-01-21",
     "close": 91.09,
-    "composite_score": 0.5731,
+    "composite_score": 0.5734,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6354,
+      "log_regression": 0.6362,
       "ma200_multiple": 0.6187,
       "rsi14": 0.4632,
       "vol_adj_momentum": 0.5171
@@ -16290,14 +16290,14 @@
   {
     "date": "2024-02-08",
     "close": 102.76,
-    "composite_score": 0.6129,
+    "composite_score": 0.6131,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.6601,
+      "log_regression": 0.6609,
       "ma200_multiple": 0.6163,
       "rsi14": 0.5874,
       "vol_adj_momentum": 0.5513
@@ -16370,14 +16370,14 @@
   {
     "date": "2024-02-13",
     "close": 112.48,
-    "composite_score": 0.6692,
+    "composite_score": 0.6695,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.6903,
+      "log_regression": 0.6911,
       "ma200_multiple": 0.6295,
       "rsi14": 0.6688,
       "vol_adj_momentum": 0.6825
@@ -16690,14 +16690,14 @@
   {
     "date": "2024-03-04",
     "close": 133.27,
-    "composite_score": 0.7214,
+    "composite_score": 0.7216,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7197,
+      "log_regression": 0.7204,
       "ma200_multiple": 0.6375,
       "rsi14": 0.7403,
       "vol_adj_momentum": 0.8103
@@ -16738,14 +16738,14 @@
   {
     "date": "2024-03-07",
     "close": 143.82,
-    "composite_score": 0.7373,
+    "composite_score": 0.7376,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7372,
+      "log_regression": 0.7379,
       "ma200_multiple": 0.6598,
       "rsi14": 0.7341,
       "vol_adj_momentum": 0.8375
@@ -16802,14 +16802,14 @@
   {
     "date": "2024-03-11",
     "close": 148.83,
-    "composite_score": 0.7369,
+    "composite_score": 0.7372,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7448,
+      "log_regression": 0.7456,
       "ma200_multiple": 0.6562,
       "rsi14": 0.7557,
       "vol_adj_momentum": 0.8052
@@ -16898,14 +16898,14 @@
   {
     "date": "2024-03-17",
     "close": 201.86,
-    "composite_score": 0.8225,
+    "composite_score": 0.8228,
     "zone": "Sell Tier 3 / Exit",
     "tier": "sell3",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 20% or full position",
     "components": {
-      "log_regression": 0.7886,
+      "log_regression": 0.7894,
       "ma200_multiple": 0.7513,
       "rsi14": 0.881,
       "vol_adj_momentum": 0.9125
@@ -16930,14 +16930,14 @@
   {
     "date": "2024-03-19",
     "close": 169.82,
-    "composite_score": 0.7318,
+    "composite_score": 0.7321,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7608,
+      "log_regression": 0.7616,
       "ma200_multiple": 0.6758,
       "rsi14": 0.6083,
       "vol_adj_momentum": 0.8747
@@ -16946,14 +16946,14 @@
   {
     "date": "2024-03-20",
     "close": 191.77,
-    "composite_score": 0.7635,
+    "composite_score": 0.7638,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7777,
+      "log_regression": 0.7785,
       "ma200_multiple": 0.7261,
       "rsi14": 0.6819,
       "vol_adj_momentum": 0.8672
@@ -17058,14 +17058,14 @@
   {
     "date": "2024-03-27",
     "close": 186.33,
-    "composite_score": 0.7356,
+    "composite_score": 0.7359,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7728,
+      "log_regression": 0.7736,
       "ma200_multiple": 0.6762,
       "rsi14": 0.6147,
       "vol_adj_momentum": 0.8657
@@ -17346,14 +17346,14 @@
   {
     "date": "2024-04-14",
     "close": 151.25,
-    "composite_score": 0.5355,
+    "composite_score": 0.5357,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.723,
+      "log_regression": 0.7238,
       "ma200_multiple": 0.5517,
       "rsi14": 0.3992,
       "vol_adj_momentum": 0.3232
@@ -17458,14 +17458,14 @@
   {
     "date": "2024-04-21",
     "close": 148.8,
-    "composite_score": 0.5171,
+    "composite_score": 0.5173,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7148,
+      "log_regression": 0.7156,
       "ma200_multiple": 0.537,
       "rsi14": 0.441,
       "vol_adj_momentum": 0.2222
@@ -17474,14 +17474,14 @@
   {
     "date": "2024-04-22",
     "close": 156.95,
-    "composite_score": 0.5493,
+    "composite_score": 0.5495,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7335,
+      "log_regression": 0.7343,
       "ma200_multiple": 0.55,
       "rsi14": 0.4896,
       "vol_adj_momentum": 0.2857
@@ -17634,14 +17634,14 @@
   {
     "date": "2024-05-02",
     "close": 137.58,
-    "composite_score": 0.4657,
+    "composite_score": 0.466,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6877,
+      "log_regression": 0.6885,
       "ma200_multiple": 0.496,
       "rsi14": 0.4257,
       "vol_adj_momentum": 0.0794
@@ -17810,14 +17810,14 @@
   {
     "date": "2024-05-13",
     "close": 147.54,
-    "composite_score": 0.5667,
+    "composite_score": 0.5672,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7063,
+      "log_regression": 0.7077,
       "ma200_multiple": 0.4956,
       "rsi14": 0.5007,
       "vol_adj_momentum": 0.4774
@@ -17986,14 +17986,14 @@
   {
     "date": "2024-05-24",
     "close": 167.7,
-    "composite_score": 0.621,
+    "composite_score": 0.6212,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7411,
+      "log_regression": 0.7419,
       "ma200_multiple": 0.5163,
       "rsi14": 0.5486,
       "vol_adj_momentum": 0.6139
@@ -18066,14 +18066,14 @@
   {
     "date": "2024-05-29",
     "close": 168.32,
-    "composite_score": 0.6274,
+    "composite_score": 0.6276,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7392,
+      "log_regression": 0.7399,
       "ma200_multiple": 0.5094,
       "rsi14": 0.5446,
       "vol_adj_momentum": 0.6621
@@ -18114,14 +18114,14 @@
   {
     "date": "2024-06-01",
     "close": 166.14,
-    "composite_score": 0.6255,
+    "composite_score": 0.6257,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7362,
+      "log_regression": 0.7369,
       "ma200_multiple": 0.4968,
       "rsi14": 0.5259,
       "vol_adj_momentum": 0.6923
@@ -18130,14 +18130,14 @@
   {
     "date": "2024-06-02",
     "close": 163.15,
-    "composite_score": 0.6073,
+    "composite_score": 0.6075,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7313,
+      "log_regression": 0.732,
       "ma200_multiple": 0.4885,
       "rsi14": 0.4981,
       "vol_adj_momentum": 0.648
@@ -18210,14 +18210,14 @@
   {
     "date": "2024-06-07",
     "close": 162.5,
-    "composite_score": 0.5929,
+    "composite_score": 0.5931,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7251,
+      "log_regression": 0.7258,
       "ma200_multiple": 0.4796,
       "rsi14": 0.4774,
       "vol_adj_momentum": 0.6185
@@ -18242,14 +18242,14 @@
   {
     "date": "2024-06-09",
     "close": 162.12,
-    "composite_score": 0.5854,
+    "composite_score": 0.5857,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7234,
+      "log_regression": 0.7241,
       "ma200_multiple": 0.4775,
       "rsi14": 0.4804,
       "vol_adj_momentum": 0.584
@@ -18290,14 +18290,14 @@
   {
     "date": "2024-06-12",
     "close": 155.22,
-    "composite_score": 0.5616,
+    "composite_score": 0.5619,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7019,
+      "log_regression": 0.7026,
       "ma200_multiple": 0.47,
       "rsi14": 0.441,
       "vol_adj_momentum": 0.5514
@@ -18338,14 +18338,14 @@
   {
     "date": "2024-06-15",
     "close": 145.52,
-    "composite_score": 0.499,
+    "composite_score": 0.4993,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6754,
+      "log_regression": 0.6762,
       "ma200_multiple": 0.4391,
       "rsi14": 0.3891,
       "vol_adj_momentum": 0.3751
@@ -18386,14 +18386,14 @@
   {
     "date": "2024-06-18",
     "close": 137.41,
-    "composite_score": 0.4328,
+    "composite_score": 0.433,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6527,
+      "log_regression": 0.6534,
       "ma200_multiple": 0.3963,
       "rsi14": 0.3587,
       "vol_adj_momentum": 0.1676
@@ -18434,14 +18434,14 @@
   {
     "date": "2024-06-21",
     "close": 134.6,
-    "composite_score": 0.3937,
+    "composite_score": 0.394,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6478,
+      "log_regression": 0.6485,
       "ma200_multiple": 0.3777,
       "rsi14": 0.3494,
       "vol_adj_momentum": 0.0135
@@ -18578,14 +18578,14 @@
   {
     "date": "2024-06-30",
     "close": 146.61,
-    "composite_score": 0.4863,
+    "composite_score": 0.4865,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6746,
+      "log_regression": 0.6754,
       "ma200_multiple": 0.4254,
       "rsi14": 0.5084,
       "vol_adj_momentum": 0.2106
@@ -18594,14 +18594,14 @@
   {
     "date": "2024-07-01",
     "close": 146.67,
-    "composite_score": 0.4906,
+    "composite_score": 0.4909,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6742,
+      "log_regression": 0.6749,
       "ma200_multiple": 0.4229,
       "rsi14": 0.5089,
       "vol_adj_momentum": 0.2357
@@ -18738,14 +18738,14 @@
   {
     "date": "2024-07-10",
     "close": 141.98,
-    "composite_score": 0.4879,
+    "composite_score": 0.4884,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.658,
+      "log_regression": 0.6594,
       "ma200_multiple": 0.3839,
       "rsi14": 0.4961,
       "vol_adj_momentum": 0.3119
@@ -18818,14 +18818,14 @@
   {
     "date": "2024-07-15",
     "close": 159.38,
-    "composite_score": 0.59,
+    "composite_score": 0.5905,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7073,
+      "log_regression": 0.7087,
       "ma200_multiple": 0.4655,
       "rsi14": 0.6035,
       "vol_adj_momentum": 0.5268
@@ -18866,14 +18866,14 @@
   {
     "date": "2024-07-18",
     "close": 159.22,
-    "composite_score": 0.598,
+    "composite_score": 0.5982,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7051,
+      "log_regression": 0.7058,
       "ma200_multiple": 0.4611,
       "rsi14": 0.5907,
       "vol_adj_momentum": 0.589
@@ -19010,14 +19010,14 @@
   {
     "date": "2024-07-27",
     "close": 183.92,
-    "composite_score": 0.6582,
+    "composite_score": 0.6585,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7574,
+      "log_regression": 0.7581,
       "ma200_multiple": 0.4955,
       "rsi14": 0.6442,
       "vol_adj_momentum": 0.7021
@@ -19026,14 +19026,14 @@
   {
     "date": "2024-07-28",
     "close": 184.9,
-    "composite_score": 0.6655,
+    "composite_score": 0.6657,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7583,
+      "log_regression": 0.759,
       "ma200_multiple": 0.4959,
       "rsi14": 0.6487,
       "vol_adj_momentum": 0.732
@@ -19090,14 +19090,14 @@
   {
     "date": "2024-08-01",
     "close": 167.37,
-    "composite_score": 0.5919,
+    "composite_score": 0.5921,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.719,
+      "log_regression": 0.7197,
       "ma200_multiple": 0.4621,
       "rsi14": 0.5077,
       "vol_adj_momentum": 0.6157
@@ -19122,14 +19122,14 @@
   {
     "date": "2024-08-03",
     "close": 142.52,
-    "composite_score": 0.5034,
+    "composite_score": 0.5037,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.641,
+      "log_regression": 0.6417,
       "ma200_multiple": 0.3508,
       "rsi14": 0.3697,
       "vol_adj_momentum": 0.5873
@@ -19138,14 +19138,14 @@
   {
     "date": "2024-08-04",
     "close": 138.33,
-    "composite_score": 0.4843,
+    "composite_score": 0.4846,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6302,
+      "log_regression": 0.6309,
       "ma200_multiple": 0.3278,
       "rsi14": 0.3516,
       "vol_adj_momentum": 0.5574
@@ -19490,14 +19490,14 @@
   {
     "date": "2024-08-26",
     "close": 157.12,
-    "composite_score": 0.5042,
+    "composite_score": 0.5044,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6818,
+      "log_regression": 0.6825,
       "ma200_multiple": 0.392,
       "rsi14": 0.5522,
       "vol_adj_momentum": 0.2857
@@ -19650,14 +19650,14 @@
   {
     "date": "2024-09-05",
     "close": 129.41,
-    "composite_score": 0.4301,
+    "composite_score": 0.4303,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5945,
+      "log_regression": 0.5952,
       "ma200_multiple": 0.2603,
       "rsi14": 0.3961,
       "vol_adj_momentum": 0.3887
@@ -19858,14 +19858,14 @@
   {
     "date": "2024-09-18",
     "close": 134.34,
-    "composite_score": 0.4447,
+    "composite_score": 0.4449,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.604,
+      "log_regression": 0.6047,
       "ma200_multiple": 0.27,
       "rsi14": 0.4728,
       "vol_adj_momentum": 0.356
@@ -19874,14 +19874,14 @@
   {
     "date": "2024-09-19",
     "close": 142.89,
-    "composite_score": 0.4968,
+    "composite_score": 0.497,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6256,
+      "log_regression": 0.6262,
       "ma200_multiple": 0.3158,
       "rsi14": 0.5573,
       "vol_adj_momentum": 0.437
@@ -19906,14 +19906,14 @@
   {
     "date": "2024-09-21",
     "close": 149.41,
-    "composite_score": 0.5422,
+    "composite_score": 0.5424,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.648,
+      "log_regression": 0.6487,
       "ma200_multiple": 0.356,
       "rsi14": 0.6103,
       "vol_adj_momentum": 0.5216
@@ -20098,14 +20098,14 @@
   {
     "date": "2024-10-03",
     "close": 136.82,
-    "composite_score": 0.4854,
+    "composite_score": 0.4857,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.602,
+      "log_regression": 0.6026,
       "ma200_multiple": 0.2812,
       "rsi14": 0.4262,
       "vol_adj_momentum": 0.596
@@ -20146,14 +20146,14 @@
   {
     "date": "2024-10-06",
     "close": 146.48,
-    "composite_score": 0.5427,
+    "composite_score": 0.5429,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6278,
+      "log_regression": 0.6285,
       "ma200_multiple": 0.3458,
       "rsi14": 0.5185,
       "vol_adj_momentum": 0.664
@@ -20482,14 +20482,14 @@
   {
     "date": "2024-10-27",
     "close": 176.63,
-    "composite_score": 0.6405,
+    "composite_score": 0.6408,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.729,
+      "log_regression": 0.7297,
       "ma200_multiple": 0.5016,
       "rsi14": 0.6546,
       "vol_adj_momentum": 0.6452
@@ -20514,14 +20514,14 @@
   {
     "date": "2024-10-29",
     "close": 179.42,
-    "composite_score": 0.6499,
+    "composite_score": 0.6501,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7352,
+      "log_regression": 0.7359,
       "ma200_multiple": 0.5075,
       "rsi14": 0.6706,
       "vol_adj_momentum": 0.658
@@ -20594,14 +20594,14 @@
   {
     "date": "2024-11-03",
     "close": 162.53,
-    "composite_score": 0.5894,
+    "composite_score": 0.5897,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6766,
+      "log_regression": 0.6772,
       "ma200_multiple": 0.4405,
       "rsi14": 0.4952,
       "vol_adj_momentum": 0.7173
@@ -20610,14 +20610,14 @@
   {
     "date": "2024-11-04",
     "close": 157.95,
-    "composite_score": 0.5601,
+    "composite_score": 0.5604,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6574,
+      "log_regression": 0.658,
       "ma200_multiple": 0.4156,
       "rsi14": 0.4539,
       "vol_adj_momentum": 0.6768
@@ -20770,14 +20770,14 @@
   {
     "date": "2024-11-14",
     "close": 209.57,
-    "composite_score": 0.7078,
+    "composite_score": 0.708,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7855,
+      "log_regression": 0.7861,
       "ma200_multiple": 0.5478,
       "rsi14": 0.6593,
       "vol_adj_momentum": 0.8202
@@ -20898,14 +20898,14 @@
   {
     "date": "2024-11-22",
     "close": 256.9,
-    "composite_score": 0.7688,
+    "composite_score": 0.769,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.8268,
+      "log_regression": 0.8275,
       "ma200_multiple": 0.6147,
       "rsi14": 0.7737,
       "vol_adj_momentum": 0.855
@@ -20994,14 +20994,14 @@
   {
     "date": "2024-11-28",
     "close": 237.59,
-    "composite_score": 0.7015,
+    "composite_score": 0.7017,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.8097,
+      "log_regression": 0.8103,
       "ma200_multiple": 0.5786,
       "rsi14": 0.5952,
       "vol_adj_momentum": 0.7721
@@ -21090,14 +21090,14 @@
   {
     "date": "2024-12-04",
     "close": 229.15,
-    "composite_score": 0.6849,
+    "composite_score": 0.6851,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7964,
+      "log_regression": 0.7971,
       "ma200_multiple": 0.5599,
       "rsi14": 0.5221,
       "vol_adj_momentum": 0.8085
@@ -21170,14 +21170,14 @@
   {
     "date": "2024-12-09",
     "close": 216.63,
-    "composite_score": 0.6181,
+    "composite_score": 0.6183,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7775,
+      "log_regression": 0.7781,
       "ma200_multiple": 0.5265,
       "rsi14": 0.4364,
       "vol_adj_momentum": 0.6353
@@ -21234,14 +21234,14 @@
   {
     "date": "2024-12-13",
     "close": 224.79,
-    "composite_score": 0.6148,
+    "composite_score": 0.6151,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7856,
+      "log_regression": 0.7863,
       "ma200_multiple": 0.5372,
       "rsi14": 0.4894,
       "vol_adj_momentum": 0.5385
@@ -21314,14 +21314,14 @@
   {
     "date": "2024-12-18",
     "close": 206.53,
-    "composite_score": 0.5383,
+    "composite_score": 0.5386,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7568,
+      "log_regression": 0.7574,
       "ma200_multiple": 0.5041,
       "rsi14": 0.4035,
       "vol_adj_momentum": 0.3338
@@ -21346,14 +21346,14 @@
   {
     "date": "2024-12-20",
     "close": 194.48,
-    "composite_score": 0.4887,
+    "composite_score": 0.4891,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7357,
+      "log_regression": 0.737,
       "ma200_multiple": 0.4834,
       "rsi14": 0.3577,
       "vol_adj_momentum": 0.194
@@ -21378,14 +21378,14 @@
   {
     "date": "2024-12-22",
     "close": 180.52,
-    "composite_score": 0.4199,
+    "composite_score": 0.4203,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6966,
+      "log_regression": 0.6978,
       "ma200_multiple": 0.4332,
       "rsi14": 0.3087,
       "vol_adj_momentum": 0.0301
@@ -21410,14 +21410,14 @@
   {
     "date": "2024-12-24",
     "close": 197.09,
-    "composite_score": 0.4763,
+    "composite_score": 0.4766,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7389,
+      "log_regression": 0.7395,
       "ma200_multiple": 0.4922,
       "rsi14": 0.4208,
       "vol_adj_momentum": 0.0526
@@ -21506,14 +21506,14 @@
   {
     "date": "2024-12-30",
     "close": 191.38,
-    "composite_score": 0.4733,
+    "composite_score": 0.4735,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7243,
+      "log_regression": 0.7249,
       "ma200_multiple": 0.4685,
       "rsi14": 0.423,
       "vol_adj_momentum": 0.0905
@@ -21618,14 +21618,14 @@
   {
     "date": "2025-01-06",
     "close": 218.22,
-    "composite_score": 0.5804,
+    "composite_score": 0.5806,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7727,
+      "log_regression": 0.7733,
       "ma200_multiple": 0.5155,
       "rsi14": 0.5748,
       "vol_adj_momentum": 0.3304
@@ -21858,14 +21858,14 @@
   {
     "date": "2025-01-21",
     "close": 250.33,
-    "composite_score": 0.7082,
+    "composite_score": 0.7084,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.8166,
+      "log_regression": 0.8172,
       "ma200_multiple": 0.5723,
       "rsi14": 0.6499,
       "vol_adj_momentum": 0.7465
@@ -22018,14 +22018,14 @@
   {
     "date": "2025-01-31",
     "close": 231.77,
-    "composite_score": 0.6368,
+    "composite_score": 0.6371,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7835,
+      "log_regression": 0.7841,
       "ma200_multiple": 0.5174,
       "rsi14": 0.5198,
       "vol_adj_momentum": 0.6465
@@ -22034,14 +22034,14 @@
   {
     "date": "2025-02-01",
     "close": 213.03,
-    "composite_score": 0.5865,
+    "composite_score": 0.5867,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7494,
+      "log_regression": 0.75,
       "ma200_multiple": 0.4872,
       "rsi14": 0.4381,
       "vol_adj_momentum": 0.574
@@ -22114,14 +22114,14 @@
   {
     "date": "2025-02-06",
     "close": 189.54,
-    "composite_score": 0.4947,
+    "composite_score": 0.4949,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6886,
+      "log_regression": 0.6892,
       "ma200_multiple": 0.3863,
       "rsi14": 0.3724,
       "vol_adj_momentum": 0.4132
@@ -22194,14 +22194,14 @@
   {
     "date": "2025-02-11",
     "close": 197.96,
-    "composite_score": 0.5448,
+    "composite_score": 0.545,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7132,
+      "log_regression": 0.7139,
       "ma200_multiple": 0.4247,
       "rsi14": 0.419,
       "vol_adj_momentum": 0.5261
@@ -22210,14 +22210,14 @@
   {
     "date": "2025-02-12",
     "close": 196.78,
-    "composite_score": 0.5424,
+    "composite_score": 0.5426,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.708,
+      "log_regression": 0.7086,
       "ma200_multiple": 0.4177,
       "rsi14": 0.4136,
       "vol_adj_momentum": 0.5373
@@ -22290,14 +22290,14 @@
   {
     "date": "2025-02-17",
     "close": 177.53,
-    "composite_score": 0.39,
+    "composite_score": 0.3902,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6392,
+      "log_regression": 0.6398,
       "ma200_multiple": 0.3347,
       "rsi14": 0.3362,
       "vol_adj_momentum": 0.0769
@@ -22338,14 +22338,14 @@
   {
     "date": "2025-02-20",
     "close": 176.0,
-    "composite_score": 0.3769,
+    "composite_score": 0.3771,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6344,
+      "log_regression": 0.635,
       "ma200_multiple": 0.3233,
       "rsi14": 0.3616,
       "vol_adj_momentum": 0.0085
@@ -22386,14 +22386,14 @@
   {
     "date": "2025-02-23",
     "close": 167.94,
-    "composite_score": 0.3474,
+    "composite_score": 0.3476,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.6001,
+      "log_regression": 0.6007,
       "ma200_multiple": 0.2762,
       "rsi14": 0.3392,
       "vol_adj_momentum": 0.0024
@@ -22482,14 +22482,14 @@
   {
     "date": "2025-03-01",
     "close": 143.66,
-    "composite_score": 0.3049,
+    "composite_score": 0.3051,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.524,
+      "log_regression": 0.5246,
       "ma200_multiple": 0.2151,
       "rsi14": 0.328,
       "vol_adj_momentum": 0.0102
@@ -22514,14 +22514,14 @@
   {
     "date": "2025-03-03",
     "close": 142.16,
-    "composite_score": 0.3307,
+    "composite_score": 0.3309,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.5174,
+      "log_regression": 0.518,
       "ma200_multiple": 0.2095,
       "rsi14": 0.393,
       "vol_adj_momentum": 0.093
@@ -22610,14 +22610,14 @@
   {
     "date": "2025-03-09",
     "close": 126.51,
-    "composite_score": 0.3189,
+    "composite_score": 0.3191,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4815,
+      "log_regression": 0.4821,
       "ma200_multiple": 0.1854,
       "rsi14": 0.3469,
       "vol_adj_momentum": 0.1734
@@ -22722,14 +22722,14 @@
   {
     "date": "2025-03-16",
     "close": 126.13,
-    "composite_score": 0.3255,
+    "composite_score": 0.3257,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4795,
+      "log_regression": 0.48,
       "ma200_multiple": 0.187,
       "rsi14": 0.3928,
       "vol_adj_momentum": 0.162
@@ -22738,14 +22738,14 @@
   {
     "date": "2025-03-17",
     "close": 128.01,
-    "composite_score": 0.3317,
+    "composite_score": 0.3319,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4833,
+      "log_regression": 0.4839,
       "ma200_multiple": 0.1929,
       "rsi14": 0.4043,
       "vol_adj_momentum": 0.1673
@@ -22770,14 +22770,14 @@
   {
     "date": "2025-03-19",
     "close": 135.33,
-    "composite_score": 0.3604,
+    "composite_score": 0.3606,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.4976,
+      "log_regression": 0.4982,
       "ma200_multiple": 0.2063,
       "rsi14": 0.4547,
       "vol_adj_momentum": 0.2188
@@ -22802,14 +22802,14 @@
   {
     "date": "2025-03-21",
     "close": 128.48,
-    "composite_score": 0.3543,
+    "composite_score": 0.3545,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.4846,
+      "log_regression": 0.4852,
       "ma200_multiple": 0.1942,
       "rsi14": 0.4247,
       "vol_adj_momentum": 0.2559
@@ -22818,14 +22818,14 @@
   {
     "date": "2025-03-22",
     "close": 128.51,
-    "composite_score": 0.3525,
+    "composite_score": 0.3527,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.4843,
+      "log_regression": 0.4849,
       "ma200_multiple": 0.1947,
       "rsi14": 0.4249,
       "vol_adj_momentum": 0.2469
@@ -22866,14 +22866,14 @@
   {
     "date": "2025-03-25",
     "close": 143.64,
-    "composite_score": 0.4097,
+    "composite_score": 0.4099,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.519,
+      "log_regression": 0.5195,
       "ma200_multiple": 0.2263,
       "rsi14": 0.5216,
       "vol_adj_momentum": 0.3359
@@ -22898,14 +22898,14 @@
   {
     "date": "2025-03-27",
     "close": 138.43,
-    "composite_score": 0.4145,
+    "composite_score": 0.4147,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.503,
+      "log_regression": 0.5036,
       "ma200_multiple": 0.2136,
       "rsi14": 0.4894,
       "vol_adj_momentum": 0.4361
@@ -22930,14 +22930,14 @@
   {
     "date": "2025-03-29",
     "close": 124.58,
-    "composite_score": 0.3784,
+    "composite_score": 0.3786,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.4722,
+      "log_regression": 0.4728,
       "ma200_multiple": 0.182,
       "rsi14": 0.4094,
       "vol_adj_momentum": 0.4285
@@ -22978,14 +22978,14 @@
   {
     "date": "2025-04-01",
     "close": 126.67,
-    "composite_score": 0.3475,
+    "composite_score": 0.3477,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4761,
+      "log_regression": 0.4767,
       "ma200_multiple": 0.19,
       "rsi14": 0.4283,
       "vol_adj_momentum": 0.2383
@@ -23058,14 +23058,14 @@
   {
     "date": "2025-04-06",
     "close": 105.91,
-    "composite_score": 0.2826,
+    "composite_score": 0.2828,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4247,
+      "log_regression": 0.4253,
       "ma200_multiple": 0.1282,
       "rsi14": 0.3296,
       "vol_adj_momentum": 0.18
@@ -23314,14 +23314,14 @@
   {
     "date": "2025-04-22",
     "close": 148.79,
-    "composite_score": 0.4929,
+    "composite_score": 0.4931,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.535,
+      "log_regression": 0.5355,
       "ma200_multiple": 0.2512,
       "rsi14": 0.6356,
       "vol_adj_momentum": 0.5787
@@ -23330,14 +23330,14 @@
   {
     "date": "2025-04-23",
     "close": 151.1,
-    "composite_score": 0.497,
+    "composite_score": 0.4972,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5434,
+      "log_regression": 0.544,
       "ma200_multiple": 0.2533,
       "rsi14": 0.6479,
       "vol_adj_momentum": 0.5696
@@ -23346,14 +23346,14 @@
   {
     "date": "2025-04-24",
     "close": 152.55,
-    "composite_score": 0.5,
+    "composite_score": 0.5002,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5466,
+      "log_regression": 0.5471,
       "ma200_multiple": 0.2573,
       "rsi14": 0.6557,
       "vol_adj_momentum": 0.5664
@@ -23362,14 +23362,14 @@
   {
     "date": "2025-04-25",
     "close": 150.82,
-    "composite_score": 0.4945,
+    "composite_score": 0.4947,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5398,
+      "log_regression": 0.5404,
       "ma200_multiple": 0.2531,
       "rsi14": 0.6375,
       "vol_adj_momentum": 0.5742
@@ -23378,14 +23378,14 @@
   {
     "date": "2025-04-26",
     "close": 149.21,
-    "composite_score": 0.4881,
+    "composite_score": 0.4883,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5343,
+      "log_regression": 0.5349,
       "ma200_multiple": 0.2512,
       "rsi14": 0.6202,
       "vol_adj_momentum": 0.5715
@@ -23394,14 +23394,14 @@
   {
     "date": "2025-04-27",
     "close": 147.98,
-    "composite_score": 0.4874,
+    "composite_score": 0.4876,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5288,
+      "log_regression": 0.5293,
       "ma200_multiple": 0.2493,
       "rsi14": 0.6066,
       "vol_adj_momentum": 0.5933
@@ -23410,14 +23410,14 @@
   {
     "date": "2025-04-28",
     "close": 147.84,
-    "composite_score": 0.493,
+    "composite_score": 0.4932,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5279,
+      "log_regression": 0.5285,
       "ma200_multiple": 0.2491,
       "rsi14": 0.605,
       "vol_adj_momentum": 0.6249
@@ -23442,14 +23442,14 @@
   {
     "date": "2025-04-30",
     "close": 147.54,
-    "composite_score": 0.4937,
+    "composite_score": 0.4939,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5267,
+      "log_regression": 0.5273,
       "ma200_multiple": 0.2488,
       "rsi14": 0.5972,
       "vol_adj_momentum": 0.6386
@@ -23554,14 +23554,14 @@
   {
     "date": "2025-05-07",
     "close": 147.32,
-    "composite_score": 0.5194,
+    "composite_score": 0.5196,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5228,
+      "log_regression": 0.5234,
       "ma200_multiple": 0.2501,
       "rsi14": 0.571,
       "vol_adj_momentum": 0.7984
@@ -23602,14 +23602,14 @@
   {
     "date": "2025-05-10",
     "close": 177.89,
-    "composite_score": 0.6452,
+    "composite_score": 0.6454,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.6223,
+      "log_regression": 0.6228,
       "ma200_multiple": 0.3743,
       "rsi14": 0.7731,
       "vol_adj_momentum": 0.8962
@@ -23826,14 +23826,14 @@
   {
     "date": "2025-05-24",
     "close": 175.87,
-    "composite_score": 0.5654,
+    "composite_score": 0.5656,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.607,
+      "log_regression": 0.6076,
       "ma200_multiple": 0.3713,
       "rsi14": 0.5993,
       "vol_adj_momentum": 0.7014
@@ -23874,14 +23874,14 @@
   {
     "date": "2025-05-27",
     "close": 176.71,
-    "composite_score": 0.5723,
+    "composite_score": 0.5725,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6105,
+      "log_regression": 0.6111,
       "ma200_multiple": 0.3769,
       "rsi14": 0.6029,
       "vol_adj_momentum": 0.719
@@ -23938,14 +23938,14 @@
   {
     "date": "2025-05-31",
     "close": 156.45,
-    "composite_score": 0.457,
+    "composite_score": 0.4572,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5442,
+      "log_regression": 0.5447,
       "ma200_multiple": 0.2724,
       "rsi14": 0.4162,
       "vol_adj_momentum": 0.5761
@@ -23970,14 +23970,14 @@
   {
     "date": "2025-06-02",
     "close": 156.83,
-    "composite_score": 0.4586,
+    "composite_score": 0.4588,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5447,
+      "log_regression": 0.5452,
       "ma200_multiple": 0.2755,
       "rsi14": 0.4222,
       "vol_adj_momentum": 0.5731
@@ -23986,14 +23986,14 @@
   {
     "date": "2025-06-03",
     "close": 155.19,
-    "composite_score": 0.4522,
+    "composite_score": 0.4524,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5364,
+      "log_regression": 0.537,
       "ma200_multiple": 0.2708,
       "rsi14": 0.4083,
       "vol_adj_momentum": 0.5757
@@ -24002,14 +24002,14 @@
   {
     "date": "2025-06-04",
     "close": 153.26,
-    "composite_score": 0.443,
+    "composite_score": 0.4434,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5293,
+      "log_regression": 0.5304,
       "ma200_multiple": 0.2672,
       "rsi14": 0.392,
       "vol_adj_momentum": 0.5628
@@ -24034,14 +24034,14 @@
   {
     "date": "2025-06-06",
     "close": 147.83,
-    "composite_score": 0.4136,
+    "composite_score": 0.4138,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5026,
+      "log_regression": 0.5031,
       "ma200_multiple": 0.2538,
       "rsi14": 0.3712,
       "vol_adj_momentum": 0.5003
@@ -24130,14 +24130,14 @@
   {
     "date": "2025-06-12",
     "close": 152.32,
-    "composite_score": 0.3777,
+    "composite_score": 0.3778,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5201,
+      "log_regression": 0.5207,
       "ma200_multiple": 0.2745,
       "rsi14": 0.4369,
       "vol_adj_momentum": 0.1981
@@ -24178,14 +24178,14 @@
   {
     "date": "2025-06-15",
     "close": 152.97,
-    "composite_score": 0.3887,
+    "composite_score": 0.3891,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5232,
+      "log_regression": 0.5243,
       "ma200_multiple": 0.2819,
       "rsi14": 0.4634,
       "vol_adj_momentum": 0.2124
@@ -24194,14 +24194,14 @@
   {
     "date": "2025-06-16",
     "close": 150.72,
-    "composite_score": 0.3854,
+    "composite_score": 0.3856,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5099,
+      "log_regression": 0.5104,
       "ma200_multiple": 0.275,
       "rsi14": 0.4464,
       "vol_adj_momentum": 0.2445
@@ -24306,14 +24306,14 @@
   {
     "date": "2025-06-23",
     "close": 144.51,
-    "composite_score": 0.3379,
+    "composite_score": 0.3381,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4893,
+      "log_regression": 0.4899,
       "ma200_multiple": 0.2649,
       "rsi14": 0.4505,
       "vol_adj_momentum": 0.0517
@@ -24386,14 +24386,14 @@
   {
     "date": "2025-06-28",
     "close": 150.72,
-    "composite_score": 0.398,
+    "composite_score": 0.3984,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5076,
+      "log_regression": 0.5087,
       "ma200_multiple": 0.3017,
       "rsi14": 0.5175,
       "vol_adj_momentum": 0.207
@@ -24450,14 +24450,14 @@
   {
     "date": "2025-07-02",
     "close": 152.27,
-    "composite_score": 0.4467,
+    "composite_score": 0.4471,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.512,
+      "log_regression": 0.5132,
       "ma200_multiple": 0.3167,
       "rsi14": 0.5241,
       "vol_adj_momentum": 0.4175
@@ -24466,14 +24466,14 @@
   {
     "date": "2025-07-03",
     "close": 152.36,
-    "composite_score": 0.4522,
+    "composite_score": 0.4526,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5117,
+      "log_regression": 0.5129,
       "ma200_multiple": 0.3194,
       "rsi14": 0.5248,
       "vol_adj_momentum": 0.4413
@@ -24546,14 +24546,14 @@
   {
     "date": "2025-07-08",
     "close": 151.67,
-    "composite_score": 0.4614,
+    "composite_score": 0.4616,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.507,
+      "log_regression": 0.5075,
       "ma200_multiple": 0.3268,
       "rsi14": 0.5203,
       "vol_adj_momentum": 0.4908
@@ -24610,14 +24610,14 @@
   {
     "date": "2025-07-12",
     "close": 160.69,
-    "composite_score": 0.5113,
+    "composite_score": 0.5115,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5481,
+      "log_regression": 0.5487,
       "ma200_multiple": 0.3918,
       "rsi14": 0.5802,
       "vol_adj_momentum": 0.5275
@@ -24626,14 +24626,14 @@
   {
     "date": "2025-07-13",
     "close": 161.15,
-    "composite_score": 0.5224,
+    "composite_score": 0.5226,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5523,
+      "log_regression": 0.5528,
       "ma200_multiple": 0.3932,
       "rsi14": 0.584,
       "vol_adj_momentum": 0.5701
@@ -24658,14 +24658,14 @@
   {
     "date": "2025-07-15",
     "close": 163.98,
-    "composite_score": 0.5399,
+    "composite_score": 0.5401,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5617,
+      "log_regression": 0.5622,
       "ma200_multiple": 0.4067,
       "rsi14": 0.6087,
       "vol_adj_momentum": 0.5994
@@ -24770,14 +24770,14 @@
   {
     "date": "2025-07-22",
     "close": 205.7,
-    "composite_score": 0.7289,
+    "composite_score": 0.7291,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.6934,
+      "log_regression": 0.694,
       "ma200_multiple": 0.5567,
       "rsi14": 0.8265,
       "vol_adj_momentum": 0.9087
@@ -24786,14 +24786,14 @@
   {
     "date": "2025-07-23",
     "close": 189.4,
-    "composite_score": 0.6612,
+    "composite_score": 0.6616,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.6438,
+      "log_regression": 0.6449,
       "ma200_multiple": 0.5271,
       "rsi14": 0.6481,
       "vol_adj_momentum": 0.8722
@@ -24962,14 +24962,14 @@
   {
     "date": "2025-08-03",
     "close": 161.97,
-    "composite_score": 0.4958,
+    "composite_score": 0.496,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.541,
+      "log_regression": 0.5415,
       "ma200_multiple": 0.4024,
       "rsi14": 0.424,
       "vol_adj_momentum": 0.6053
@@ -25026,14 +25026,14 @@
   {
     "date": "2025-08-07",
     "close": 175.36,
-    "composite_score": 0.56,
+    "composite_score": 0.5602,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.582,
+      "log_regression": 0.5826,
       "ma200_multiple": 0.4805,
       "rsi14": 0.5308,
       "vol_adj_momentum": 0.65
@@ -25090,14 +25090,14 @@
   {
     "date": "2025-08-11",
     "close": 174.84,
-    "composite_score": 0.5494,
+    "composite_score": 0.5495,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.578,
+      "log_regression": 0.5785,
       "ma200_multiple": 0.4866,
       "rsi14": 0.514,
       "vol_adj_momentum": 0.613
@@ -25106,14 +25106,14 @@
   {
     "date": "2025-08-12",
     "close": 191.78,
-    "composite_score": 0.6176,
+    "composite_score": 0.618,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.6472,
+      "log_regression": 0.6482,
       "ma200_multiple": 0.5509,
       "rsi14": 0.616,
       "vol_adj_momentum": 0.651
@@ -25138,14 +25138,14 @@
   {
     "date": "2025-08-14",
     "close": 192.47,
-    "composite_score": 0.6205,
+    "composite_score": 0.6207,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.6492,
+      "log_regression": 0.6497,
       "ma200_multiple": 0.5525,
       "rsi14": 0.5921,
       "vol_adj_momentum": 0.6836
@@ -25154,14 +25154,14 @@
   {
     "date": "2025-08-15",
     "close": 185.72,
-    "composite_score": 0.5848,
+    "composite_score": 0.585,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6188,
+      "log_regression": 0.6193,
       "ma200_multiple": 0.539,
       "rsi14": 0.5467,
       "vol_adj_momentum": 0.6204
@@ -25170,14 +25170,14 @@
   {
     "date": "2025-08-16",
     "close": 189.6,
-    "composite_score": 0.5929,
+    "composite_score": 0.5931,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6359,
+      "log_regression": 0.6365,
       "ma200_multiple": 0.5502,
       "rsi14": 0.5672,
       "vol_adj_momentum": 0.5966
@@ -25202,14 +25202,14 @@
   {
     "date": "2025-08-18",
     "close": 182.94,
-    "composite_score": 0.5578,
+    "composite_score": 0.558,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.602,
+      "log_regression": 0.6025,
       "ma200_multiple": 0.5305,
       "rsi14": 0.5191,
       "vol_adj_momentum": 0.5534
@@ -25250,14 +25250,14 @@
   {
     "date": "2025-08-21",
     "close": 180.29,
-    "composite_score": 0.5105,
+    "composite_score": 0.5107,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.589,
+      "log_regression": 0.5895,
       "ma200_multiple": 0.5226,
       "rsi14": 0.4999,
       "vol_adj_momentum": 0.3685
@@ -25330,14 +25330,14 @@
   {
     "date": "2025-08-26",
     "close": 195.86,
-    "composite_score": 0.5843,
+    "composite_score": 0.5845,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6542,
+      "log_regression": 0.6547,
       "ma200_multiple": 0.5597,
       "rsi14": 0.5495,
       "vol_adj_momentum": 0.5277
@@ -25426,14 +25426,14 @@
   {
     "date": "2025-09-01",
     "close": 197.32,
-    "composite_score": 0.6141,
+    "composite_score": 0.6143,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.6558,
+      "log_regression": 0.6564,
       "ma200_multiple": 0.5606,
       "rsi14": 0.5283,
       "vol_adj_momentum": 0.6937
@@ -25522,14 +25522,14 @@
   {
     "date": "2025-09-07",
     "close": 206.35,
-    "composite_score": 0.6263,
+    "composite_score": 0.6265,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.6855,
+      "log_regression": 0.6861,
       "ma200_multiple": 0.5814,
       "rsi14": 0.5577,
       "vol_adj_momentum": 0.6472
@@ -25570,14 +25570,14 @@
   {
     "date": "2025-09-10",
     "close": 224.07,
-    "composite_score": 0.6816,
+    "composite_score": 0.6817,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7345,
+      "log_regression": 0.7351,
       "ma200_multiple": 0.6214,
       "rsi14": 0.6407,
       "vol_adj_momentum": 0.7049
@@ -25586,14 +25586,14 @@
   {
     "date": "2025-09-11",
     "close": 228.73,
-    "composite_score": 0.6888,
+    "composite_score": 0.689,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7465,
+      "log_regression": 0.747,
       "ma200_multiple": 0.6292,
       "rsi14": 0.6602,
       "vol_adj_momentum": 0.6911
@@ -25602,14 +25602,14 @@
   {
     "date": "2025-09-12",
     "close": 242.18,
-    "composite_score": 0.7141,
+    "composite_score": 0.7143,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7714,
+      "log_regression": 0.7719,
       "ma200_multiple": 0.6573,
       "rsi14": 0.7092,
       "vol_adj_momentum": 0.6896
@@ -25698,14 +25698,14 @@
   {
     "date": "2025-09-18",
     "close": 247.5,
-    "composite_score": 0.738,
+    "composite_score": 0.7384,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7764,
+      "log_regression": 0.7775,
       "ma200_multiple": 0.6601,
       "rsi14": 0.6981,
       "vol_adj_momentum": 0.808
@@ -25714,14 +25714,14 @@
   {
     "date": "2025-09-19",
     "close": 238.53,
-    "composite_score": 0.7083,
+    "composite_score": 0.7085,
     "zone": "Sell Tier 2",
     "tier": "sell2",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 10% of holdings",
     "components": {
-      "log_regression": 0.7621,
+      "log_regression": 0.7626,
       "ma200_multiple": 0.6372,
       "rsi14": 0.6216,
       "vol_adj_momentum": 0.7899
@@ -25874,14 +25874,14 @@
   {
     "date": "2025-09-29",
     "close": 212.75,
-    "composite_score": 0.5798,
+    "composite_score": 0.5804,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6908,
+      "log_regression": 0.6924,
       "ma200_multiple": 0.5613,
       "rsi14": 0.4793,
       "vol_adj_momentum": 0.5091
@@ -25890,14 +25890,14 @@
   {
     "date": "2025-09-30",
     "close": 208.68,
-    "composite_score": 0.57,
+    "composite_score": 0.5702,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6745,
+      "log_regression": 0.675,
       "ma200_multiple": 0.5514,
       "rsi14": 0.4572,
       "vol_adj_momentum": 0.5232
@@ -25906,14 +25906,14 @@
   {
     "date": "2025-10-01",
     "close": 222.04,
-    "composite_score": 0.6185,
+    "composite_score": 0.6187,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7162,
+      "log_regression": 0.7167,
       "ma200_multiple": 0.5852,
       "rsi14": 0.5333,
       "vol_adj_momentum": 0.5745
@@ -25922,14 +25922,14 @@
   {
     "date": "2025-10-02",
     "close": 234.74,
-    "composite_score": 0.6551,
+    "composite_score": 0.6553,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7509,
+      "log_regression": 0.7515,
       "ma200_multiple": 0.6158,
       "rsi14": 0.5919,
       "vol_adj_momentum": 0.5998
@@ -25938,14 +25938,14 @@
   {
     "date": "2025-10-03",
     "close": 232.84,
-    "composite_score": 0.6493,
+    "composite_score": 0.6495,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7452,
+      "log_regression": 0.7457,
       "ma200_multiple": 0.608,
       "rsi14": 0.5802,
       "vol_adj_momentum": 0.6021
@@ -25970,14 +25970,14 @@
   {
     "date": "2025-10-05",
     "close": 228.56,
-    "composite_score": 0.6399,
+    "composite_score": 0.6401,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7327,
+      "log_regression": 0.7333,
       "ma200_multiple": 0.594,
       "rsi14": 0.553,
       "vol_adj_momentum": 0.6217
@@ -25986,14 +25986,14 @@
   {
     "date": "2025-10-06",
     "close": 232.35,
-    "composite_score": 0.6543,
+    "composite_score": 0.6545,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.743,
+      "log_regression": 0.7435,
       "ma200_multiple": 0.6006,
       "rsi14": 0.5728,
       "vol_adj_momentum": 0.6479
@@ -26018,14 +26018,14 @@
   {
     "date": "2025-10-08",
     "close": 229.02,
-    "composite_score": 0.628,
+    "composite_score": 0.6282,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.7326,
+      "log_regression": 0.7332,
       "ma200_multiple": 0.5878,
       "rsi14": 0.544,
       "vol_adj_momentum": 0.5793
@@ -26034,14 +26034,14 @@
   {
     "date": "2025-10-09",
     "close": 220.93,
-    "composite_score": 0.5974,
+    "composite_score": 0.5975,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.7068,
+      "log_regression": 0.7073,
       "ma200_multiple": 0.5668,
       "rsi14": 0.498,
       "vol_adj_momentum": 0.5435
@@ -26098,14 +26098,14 @@
   {
     "date": "2025-10-13",
     "close": 208.69,
-    "composite_score": 0.515,
+    "composite_score": 0.5153,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6656,
+      "log_regression": 0.6667,
       "ma200_multiple": 0.5402,
       "rsi14": 0.4782,
       "vol_adj_momentum": 0.2566
@@ -26114,14 +26114,14 @@
   {
     "date": "2025-10-14",
     "close": 202.44,
-    "composite_score": 0.4974,
+    "composite_score": 0.4976,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6409,
+      "log_regression": 0.6415,
       "ma200_multiple": 0.5235,
       "rsi14": 0.4556,
       "vol_adj_momentum": 0.2554
@@ -26194,14 +26194,14 @@
   {
     "date": "2025-10-19",
     "close": 187.86,
-    "composite_score": 0.4321,
+    "composite_score": 0.4323,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5765,
+      "log_regression": 0.577,
       "ma200_multiple": 0.4525,
       "rsi14": 0.4173,
       "vol_adj_momentum": 0.1688
@@ -26258,14 +26258,14 @@
   {
     "date": "2025-10-23",
     "close": 191.35,
-    "composite_score": 0.466,
+    "composite_score": 0.4662,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.5884,
+      "log_regression": 0.5889,
       "ma200_multiple": 0.4637,
       "rsi14": 0.4534,
       "vol_adj_momentum": 0.2674
@@ -26274,14 +26274,14 @@
   {
     "date": "2025-10-24",
     "close": 193.59,
-    "composite_score": 0.4853,
+    "composite_score": 0.4855,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.6002,
+      "log_regression": 0.6007,
       "ma200_multiple": 0.4734,
       "rsi14": 0.4656,
       "vol_adj_momentum": 0.3188
@@ -26546,14 +26546,14 @@
   {
     "date": "2025-11-10",
     "close": 167.31,
-    "composite_score": 0.3919,
+    "composite_score": 0.3923,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.4937,
+      "log_regression": 0.4948,
       "ma200_multiple": 0.316,
       "rsi14": 0.4189,
       "vol_adj_momentum": 0.2815
@@ -26562,14 +26562,14 @@
   {
     "date": "2025-11-11",
     "close": 154.63,
-    "composite_score": 0.3302,
+    "composite_score": 0.3304,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4461,
+      "log_regression": 0.4466,
       "ma200_multiple": 0.2533,
       "rsi14": 0.362,
       "vol_adj_momentum": 0.1918
@@ -26594,14 +26594,14 @@
   {
     "date": "2025-11-13",
     "close": 144.73,
-    "composite_score": 0.2778,
+    "composite_score": 0.278,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4227,
+      "log_regression": 0.4232,
       "ma200_multiple": 0.2218,
       "rsi14": 0.3227,
       "vol_adj_momentum": 0.0495
@@ -26610,14 +26610,14 @@
   {
     "date": "2025-11-14",
     "close": 138.92,
-    "composite_score": 0.2648,
+    "composite_score": 0.265,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4157,
+      "log_regression": 0.4162,
       "ma200_multiple": 0.2045,
       "rsi14": 0.3018,
       "vol_adj_momentum": 0.039
@@ -26706,14 +26706,14 @@
   {
     "date": "2025-11-20",
     "close": 133.67,
-    "composite_score": 0.2643,
+    "composite_score": 0.2645,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4046,
+      "log_regression": 0.4051,
       "ma200_multiple": 0.1955,
       "rsi14": 0.328,
       "vol_adj_momentum": 0.041
@@ -26722,14 +26722,14 @@
   {
     "date": "2025-11-21",
     "close": 128.68,
-    "composite_score": 0.2532,
+    "composite_score": 0.2533,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.3924,
+      "log_regression": 0.3929,
       "ma200_multiple": 0.1851,
       "rsi14": 0.3073,
       "vol_adj_momentum": 0.0404
@@ -26818,14 +26818,14 @@
   {
     "date": "2025-11-27",
     "close": 140.85,
-    "composite_score": 0.2958,
+    "composite_score": 0.296,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4202,
+      "log_regression": 0.4207,
       "ma200_multiple": 0.2202,
       "rsi14": 0.4266,
       "vol_adj_momentum": 0.0419
@@ -26850,14 +26850,14 @@
   {
     "date": "2025-11-29",
     "close": 135.91,
-    "composite_score": 0.2812,
+    "composite_score": 0.2814,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.4073,
+      "log_regression": 0.4078,
       "ma200_multiple": 0.2029,
       "rsi14": 0.3943,
       "vol_adj_momentum": 0.0454
@@ -26882,14 +26882,14 @@
   {
     "date": "2025-12-01",
     "close": 126.66,
-    "composite_score": 0.2525,
+    "composite_score": 0.2527,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.3806,
+      "log_regression": 0.3811,
       "ma200_multiple": 0.1836,
       "rsi14": 0.3371,
       "vol_adj_momentum": 0.0299
@@ -27122,14 +27122,14 @@
   {
     "date": "2025-12-16",
     "close": 129.15,
-    "composite_score": 0.3334,
+    "composite_score": 0.3336,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.3818,
+      "log_regression": 0.3823,
       "ma200_multiple": 0.1914,
       "rsi14": 0.4052,
       "vol_adj_momentum": 0.3547
@@ -27138,14 +27138,14 @@
   {
     "date": "2025-12-17",
     "close": 123.27,
-    "composite_score": 0.3174,
+    "composite_score": 0.3177,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.3668,
+      "log_regression": 0.3678,
       "ma200_multiple": 0.176,
       "rsi14": 0.3569,
       "vol_adj_momentum": 0.3683
@@ -27250,14 +27250,14 @@
   {
     "date": "2025-12-24",
     "close": 122.53,
-    "composite_score": 0.3111,
+    "composite_score": 0.3112,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.3624,
+      "log_regression": 0.3629,
       "ma200_multiple": 0.1758,
       "rsi14": 0.3797,
       "vol_adj_momentum": 0.3216
@@ -27282,14 +27282,14 @@
   {
     "date": "2025-12-26",
     "close": 122.26,
-    "composite_score": 0.2886,
+    "composite_score": 0.2887,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.361,
+      "log_regression": 0.3615,
       "ma200_multiple": 0.1762,
       "rsi14": 0.3923,
       "vol_adj_momentum": 0.1986
@@ -27394,14 +27394,14 @@
   {
     "date": "2026-01-02",
     "close": 132.29,
-    "composite_score": 0.3579,
+    "composite_score": 0.358,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3962,
+      "log_regression": 0.3968,
       "ma200_multiple": 0.2156,
       "rsi14": 0.5559,
       "vol_adj_momentum": 0.2704
@@ -27410,14 +27410,14 @@
   {
     "date": "2026-01-03",
     "close": 133.37,
-    "composite_score": 0.3739,
+    "composite_score": 0.3741,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3991,
+      "log_regression": 0.3996,
       "ma200_multiple": 0.2191,
       "rsi14": 0.5698,
       "vol_adj_momentum": 0.3276
@@ -27426,14 +27426,14 @@
   {
     "date": "2026-01-04",
     "close": 134.12,
-    "composite_score": 0.398,
+    "composite_score": 0.3982,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.4019,
+      "log_regression": 0.4024,
       "ma200_multiple": 0.225,
       "rsi14": 0.5797,
       "vol_adj_momentum": 0.4257
@@ -27490,14 +27490,14 @@
   {
     "date": "2026-01-08",
     "close": 138.37,
-    "composite_score": 0.43,
+    "composite_score": 0.4302,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.4138,
+      "log_regression": 0.4143,
       "ma200_multiple": 0.2418,
       "rsi14": 0.5998,
       "vol_adj_momentum": 0.524
@@ -27538,14 +27538,14 @@
   {
     "date": "2026-01-11",
     "close": 139.7,
-    "composite_score": 0.44,
+    "composite_score": 0.4402,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.4182,
+      "log_regression": 0.4187,
       "ma200_multiple": 0.246,
       "rsi14": 0.6063,
       "vol_adj_momentum": 0.5545
@@ -27554,14 +27554,14 @@
   {
     "date": "2026-01-12",
     "close": 139.22,
-    "composite_score": 0.4409,
+    "composite_score": 0.4411,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.416,
+      "log_regression": 0.4165,
       "ma200_multiple": 0.2453,
       "rsi14": 0.5976,
       "vol_adj_momentum": 0.5724
@@ -27650,14 +27650,14 @@
   {
     "date": "2026-01-18",
     "close": 137.87,
-    "composite_score": 0.4592,
+    "composite_score": 0.4596,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.4082,
+      "log_regression": 0.4092,
       "ma200_multiple": 0.2401,
       "rsi14": 0.5147,
       "vol_adj_momentum": 0.767
@@ -27682,14 +27682,14 @@
   {
     "date": "2026-01-20",
     "close": 125.8,
-    "composite_score": 0.3699,
+    "composite_score": 0.3703,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.363,
+      "log_regression": 0.364,
       "ma200_multiple": 0.1931,
       "rsi14": 0.3814,
       "vol_adj_momentum": 0.5918
@@ -27698,14 +27698,14 @@
   {
     "date": "2026-01-21",
     "close": 129.54,
-    "composite_score": 0.3848,
+    "composite_score": 0.385,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3774,
+      "log_regression": 0.3779,
       "ma200_multiple": 0.207,
       "rsi14": 0.4318,
       "vol_adj_momentum": 0.5729
@@ -27810,14 +27810,14 @@
   {
     "date": "2026-01-28",
     "close": 125.35,
-    "composite_score": 0.3624,
+    "composite_score": 0.3626,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3595,
+      "log_regression": 0.36,
       "ma200_multiple": 0.1943,
       "rsi14": 0.4281,
       "vol_adj_momentum": 0.5118
@@ -27858,14 +27858,14 @@
   {
     "date": "2026-01-31",
     "close": 105.58,
-    "composite_score": 0.2565,
+    "composite_score": 0.2567,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.323,
+      "log_regression": 0.3235,
       "ma200_multiple": 0.134,
       "rsi14": 0.2813,
       "vol_adj_momentum": 0.2685
@@ -27906,14 +27906,14 @@
   {
     "date": "2026-02-03",
     "close": 97.89,
-    "composite_score": 0.1975,
+    "composite_score": 0.1977,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.3015,
+      "log_regression": 0.302,
       "ma200_multiple": 0.1088,
       "rsi14": 0.2723,
       "vol_adj_momentum": 0.0514
@@ -28162,14 +28162,14 @@
   {
     "date": "2026-02-19",
     "close": 82.5,
-    "composite_score": 0.1868,
+    "composite_score": 0.187,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.262,
+      "log_regression": 0.2625,
       "ma200_multiple": 0.0753,
       "rsi14": 0.3429,
       "vol_adj_momentum": 0.0386
@@ -28210,14 +28210,14 @@
   {
     "date": "2026-02-22",
     "close": 82.79,
-    "composite_score": 0.1938,
+    "composite_score": 0.194,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2626,
+      "log_regression": 0.2631,
       "ma200_multiple": 0.0791,
       "rsi14": 0.3602,
       "vol_adj_momentum": 0.0504
@@ -28258,14 +28258,14 @@
   {
     "date": "2026-02-25",
     "close": 88.06,
-    "composite_score": 0.2308,
+    "composite_score": 0.231,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.276,
+      "log_regression": 0.2765,
       "ma200_multiple": 0.1032,
       "rsi14": 0.4635,
       "vol_adj_momentum": 0.0785
@@ -28450,14 +28450,14 @@
   {
     "date": "2026-03-09",
     "close": 84.96,
-    "composite_score": 0.3017,
+    "composite_score": 0.3021,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2676,
+      "log_regression": 0.2685,
       "ma200_multiple": 0.1075,
       "rsi14": 0.4627,
       "vol_adj_momentum": 0.4433
@@ -28530,14 +28530,14 @@
   {
     "date": "2026-03-14",
     "close": 88.03,
-    "composite_score": 0.3554,
+    "composite_score": 0.3559,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2772,
+      "log_regression": 0.2786,
       "ma200_multiple": 0.1342,
       "rsi14": 0.5084,
       "vol_adj_momentum": 0.6156
@@ -28546,14 +28546,14 @@
   {
     "date": "2026-03-15",
     "close": 92.3,
-    "composite_score": 0.3785,
+    "composite_score": 0.3788,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2912,
+      "log_regression": 0.2922,
       "ma200_multiple": 0.1512,
       "rsi14": 0.573,
       "vol_adj_momentum": 0.6207
@@ -28562,14 +28562,14 @@
   {
     "date": "2026-03-16",
     "close": 96.2,
-    "composite_score": 0.3941,
+    "composite_score": 0.3944,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3004,
+      "log_regression": 0.3014,
       "ma200_multiple": 0.1614,
       "rsi14": 0.6219,
       "vol_adj_momentum": 0.6208
@@ -28578,14 +28578,14 @@
   {
     "date": "2026-03-17",
     "close": 94.62,
-    "composite_score": 0.3863,
+    "composite_score": 0.3866,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2963,
+      "log_regression": 0.2973,
       "ma200_multiple": 0.1579,
       "rsi14": 0.5923,
       "vol_adj_momentum": 0.623
@@ -28594,14 +28594,14 @@
   {
     "date": "2026-03-18",
     "close": 90.08,
-    "composite_score": 0.3578,
+    "composite_score": 0.3579,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2849,
+      "log_regression": 0.2854,
       "ma200_multiple": 0.1471,
       "rsi14": 0.5163,
       "vol_adj_momentum": 0.5899
@@ -28754,14 +28754,14 @@
   {
     "date": "2026-03-28",
     "close": 82.09,
-    "composite_score": 0.2957,
+    "composite_score": 0.2958,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2558,
+      "log_regression": 0.2563,
       "ma200_multiple": 0.1245,
       "rsi14": 0.4027,
       "vol_adj_momentum": 0.4723
@@ -28834,14 +28834,14 @@
   {
     "date": "2026-04-02",
     "close": 78.94,
-    "composite_score": 0.2593,
+    "composite_score": 0.2595,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2489,
+      "log_regression": 0.2494,
       "ma200_multiple": 0.1169,
       "rsi14": 0.369,
       "vol_adj_momentum": 0.3459
@@ -28930,14 +28930,14 @@
   {
     "date": "2026-04-08",
     "close": 82.57,
-    "composite_score": 0.3162,
+    "composite_score": 0.3164,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2579,
+      "log_regression": 0.2583,
       "ma200_multiple": 0.1587,
       "rsi14": 0.4641,
       "vol_adj_momentum": 0.4673
@@ -29074,14 +29074,14 @@
   {
     "date": "2026-04-17",
     "close": 88.76,
-    "composite_score": 0.3419,
+    "composite_score": 0.3421,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2794,
+      "log_regression": 0.2799,
       "ma200_multiple": 0.2023,
       "rsi14": 0.5646,
       "vol_adj_momentum": 0.4032
@@ -29234,14 +29234,14 @@
   {
     "date": "2026-04-27",
     "close": 84.82,
-    "composite_score": 0.3483,
+    "composite_score": 0.3485,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2622,
+      "log_regression": 0.2627,
       "ma200_multiple": 0.2085,
       "rsi14": 0.4842,
       "vol_adj_momentum": 0.5379
@@ -29362,14 +29362,14 @@
   {
     "date": "2026-05-05",
     "close": 86.29,
-    "composite_score": 0.3814,
+    "composite_score": 0.3818,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2689,
+      "log_regression": 0.2698,
       "ma200_multiple": 0.2397,
       "rsi14": 0.5429,
       "vol_adj_momentum": 0.5941
@@ -29410,14 +29410,14 @@
   {
     "date": "2026-05-08",
     "close": 92.01,
-    "composite_score": 0.4394,
+    "composite_score": 0.4396,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2971,
+      "log_regression": 0.2976,
       "ma200_multiple": 0.2823,
       "rsi14": 0.6589,
       "vol_adj_momentum": 0.6652
@@ -29426,14 +29426,14 @@
   {
     "date": "2026-05-09",
     "close": 93.13,
-    "composite_score": 0.4528,
+    "composite_score": 0.453,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3017,
+      "log_regression": 0.3022,
       "ma200_multiple": 0.2903,
       "rsi14": 0.6777,
       "vol_adj_momentum": 0.6954
@@ -29458,14 +29458,14 @@
   {
     "date": "2026-05-11",
     "close": 97.37,
-    "composite_score": 0.4875,
+    "composite_score": 0.4876,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3129,
+      "log_regression": 0.3133,
       "ma200_multiple": 0.3176,
       "rsi14": 0.7377,
       "vol_adj_momentum": 0.7552
@@ -29506,14 +29506,14 @@
   {
     "date": "2026-05-14",
     "close": 92.15,
-    "composite_score": 0.4341,
+    "composite_score": 0.4342,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2958,
+      "log_regression": 0.2962,
       "ma200_multiple": 0.2948,
       "rsi14": 0.5761,
       "vol_adj_momentum": 0.708
@@ -29618,14 +29618,14 @@
   {
     "date": "2026-05-21",
     "close": 87.36,
-    "composite_score": 0.3694,
+    "composite_score": 0.3695,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2711,
+      "log_regression": 0.2716,
       "ma200_multiple": 0.2863,
       "rsi14": 0.4905,
       "vol_adj_momentum": 0.5242
@@ -29874,14 +29874,14 @@
   {
     "date": "2026-06-06",
     "close": 62.2,
-    "composite_score": 0.1429,
+    "composite_score": 0.1431,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2103,
+      "log_regression": 0.2107,
       "ma200_multiple": 0.1486,
       "rsi14": 0.1567,
       "vol_adj_momentum": 0.0042
@@ -29906,14 +29906,14 @@
   {
     "date": "2026-06-08",
     "close": 66.82,
-    "composite_score": 0.1819,
+    "composite_score": 0.1822,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2274,
+      "log_regression": 0.2284,
       "ma200_multiple": 0.1762,
       "rsi14": 0.2865,
       "vol_adj_momentum": 0.0047
@@ -29922,14 +29922,14 @@
   {
     "date": "2026-06-09",
     "close": 64.96,
-    "composite_score": 0.1716,
+    "composite_score": 0.1717,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2194,
+      "log_regression": 0.2198,
       "ma200_multiple": 0.1649,
       "rsi14": 0.2674,
       "vol_adj_momentum": 0.0005
@@ -29954,14 +29954,14 @@
   {
     "date": "2026-06-11",
     "close": 66.93,
-    "composite_score": 0.1943,
+    "composite_score": 0.1946,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2281,
+      "log_regression": 0.229,
       "ma200_multiple": 0.1802,
       "rsi14": 0.3455,
       "vol_adj_momentum": 0.0014
@@ -29986,14 +29986,14 @@
   {
     "date": "2026-06-13",
     "close": 68.94,
-    "composite_score": 0.2115,
+    "composite_score": 0.2118,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2316,
+      "log_regression": 0.2325,
       "ma200_multiple": 0.1964,
       "rsi14": 0.3945,
       "vol_adj_momentum": 0.0122
@@ -30258,14 +30258,14 @@
   {
     "date": "2026-06-30",
     "close": 73.67,
-    "composite_score": 0.3165,
+    "composite_score": 0.3167,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2428,
+      "log_regression": 0.2433,
       "ma200_multiple": 0.2753,
       "rsi14": 0.5269,
       "vol_adj_momentum": 0.2865
@@ -30386,14 +30386,14 @@
   {
     "date": "2026-07-08",
     "close": 77.83,
-    "composite_score": 0.4334,
+    "composite_score": 0.4335,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.247,
+      "log_regression": 0.2475,
       "ma200_multiple": 0.3184,
       "rsi14": 0.5396,
       "vol_adj_momentum": 0.797
@@ -30466,14 +30466,14 @@
   {
     "date": "2026-07-13",
     "close": 75.01,
-    "composite_score": 0.3976,
+    "composite_score": 0.3978,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2432,
+      "log_regression": 0.2436,
       "ma200_multiple": 0.3074,
       "rsi14": 0.4667,
       "vol_adj_momentum": 0.7115
@@ -30530,14 +30530,14 @@
   {
     "date": "2026-07-17",
     "close": 75.04,
-    "composite_score": 0.3743,
+    "composite_score": 0.3744,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2427,
+      "log_regression": 0.2432,
       "ma200_multiple": 0.312,
       "rsi14": 0.4669,
       "vol_adj_momentum": 0.5898
@@ -30658,14 +30658,14 @@
   {
     "date": "2026-07-25",
     "close": 74.52,
-    "composite_score": 0.3886,
+    "composite_score": 0.3888,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2395,
+      "log_regression": 0.24,
       "ma200_multiple": 0.3218,
       "rsi14": 0.4476,
       "vol_adj_momentum": 0.674
@@ -30690,14 +30690,14 @@
   {
     "date": "2026-07-27",
     "close": 74.2,
-    "composite_score": 0.3809,
+    "composite_score": 0.3811,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2379,
+      "log_regression": 0.2384,
       "ma200_multiple": 0.3234,
       "rsi14": 0.4477,
       "vol_adj_momentum": 0.6362
@@ -30706,14 +30706,14 @@
   {
     "date": "2026-07-28",
     "close": 73.83,
-    "composite_score": 0.3721,
+    "composite_score": 0.3723,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2365,
+      "log_regression": 0.2369,
       "ma200_multiple": 0.3232,
       "rsi14": 0.4389,
       "vol_adj_momentum": 0.6038
@@ -30738,14 +30738,14 @@
   {
     "date": "2026-07-30",
     "close": 74.51,
-    "composite_score": 0.3664,
+    "composite_score": 0.3666,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2394,
+      "log_regression": 0.2399,
       "ma200_multiple": 0.3381,
       "rsi14": 0.4626,
       "vol_adj_momentum": 0.528
@@ -30882,14 +30882,14 @@
   {
     "date": "2026-08-08",
     "close": 76.01,
-    "composite_score": 0.3483,
+    "composite_score": 0.3485,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2471,
+      "log_regression": 0.2476,
       "ma200_multiple": 0.3769,
       "rsi14": 0.5428,
       "vol_adj_momentum": 0.2951
@@ -30962,14 +30962,14 @@
   {
     "date": "2026-08-13",
     "close": 76.28,
-    "composite_score": 0.3862,
+    "composite_score": 0.3863,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2479,
+      "log_regression": 0.2484,
       "ma200_multiple": 0.3974,
       "rsi14": 0.5465,
       "vol_adj_momentum": 0.4535
@@ -30978,14 +30978,14 @@
   {
     "date": "2026-08-14",
     "close": 75.4,
-    "composite_score": 0.3692,
+    "composite_score": 0.3694,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2433,
+      "log_regression": 0.2437,
       "ma200_multiple": 0.3886,
       "rsi14": 0.5096,
       "vol_adj_momentum": 0.4251
@@ -30994,14 +30994,14 @@
   {
     "date": "2026-08-15",
     "close": 75.35,
-    "composite_score": 0.3784,
+    "composite_score": 0.3787,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2423,
+      "log_regression": 0.2432,
       "ma200_multiple": 0.3916,
       "rsi14": 0.5075,
       "vol_adj_momentum": 0.4709
@@ -31058,14 +31058,14 @@
   {
     "date": "2026-08-19",
     "close": 85.38,
-    "composite_score": 0.491,
+    "composite_score": 0.4911,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.2695,
+      "log_regression": 0.27,
       "ma200_multiple": 0.5032,
       "rsi14": 0.7496,
       "vol_adj_momentum": 0.6045
@@ -31170,14 +31170,14 @@
   {
     "date": "2026-08-26",
     "close": 102.07,
-    "composite_score": 0.6188,
+    "composite_score": 0.6189,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.3439,
+      "log_regression": 0.3444,
       "ma200_multiple": 0.6162,
       "rsi14": 0.825,
       "vol_adj_momentum": 0.8967
@@ -31218,14 +31218,14 @@
   {
     "date": "2026-08-29",
     "close": 105.61,
-    "composite_score": 0.6162,
+    "composite_score": 0.6166,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.3525,
+      "log_regression": 0.3538,
       "ma200_multiple": 0.633,
       "rsi14": 0.7555,
       "vol_adj_momentum": 0.9172
@@ -31282,14 +31282,14 @@
   {
     "date": "2026-09-02",
     "close": 100.43,
-    "composite_score": 0.5765,
+    "composite_score": 0.5766,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3388,
+      "log_regression": 0.3392,
       "ma200_multiple": 0.6079,
       "rsi14": 0.6357,
       "vol_adj_momentum": 0.8939
@@ -31346,14 +31346,14 @@
   {
     "date": "2026-09-06",
     "close": 106.55,
-    "composite_score": 0.6023,
+    "composite_score": 0.6025,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.3571,
+      "log_regression": 0.3575,
       "ma200_multiple": 0.6339,
       "rsi14": 0.6813,
       "vol_adj_momentum": 0.913
@@ -31410,14 +31410,14 @@
   {
     "date": "2026-09-10",
     "close": 98.67,
-    "composite_score": 0.54,
+    "composite_score": 0.5402,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3276,
+      "log_regression": 0.3281,
       "ma200_multiple": 0.5963,
       "rsi14": 0.533,
       "vol_adj_momentum": 0.8483
@@ -31506,14 +31506,14 @@
   {
     "date": "2026-09-16",
     "close": 98.66,
-    "composite_score": 0.5297,
+    "composite_score": 0.5298,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.325,
+      "log_regression": 0.3254,
       "ma200_multiple": 0.5925,
       "rsi14": 0.5116,
       "vol_adj_momentum": 0.8276
@@ -31522,14 +31522,14 @@
   {
     "date": "2026-09-17",
     "close": 101.64,
-    "composite_score": 0.5459,
+    "composite_score": 0.5461,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3396,
+      "log_regression": 0.3401,
       "ma200_multiple": 0.6048,
       "rsi14": 0.5516,
       "vol_adj_momentum": 0.8277
@@ -31538,14 +31538,14 @@
   {
     "date": "2026-09-18",
     "close": 112.72,
-    "composite_score": 0.5943,
+    "composite_score": 0.5947,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3771,
+      "log_regression": 0.3785,
       "ma200_multiple": 0.657,
       "rsi14": 0.6624,
       "vol_adj_momentum": 0.8278
@@ -31586,14 +31586,14 @@
   {
     "date": "2026-09-21",
     "close": 118.9,
-    "composite_score": 0.6055,
+    "composite_score": 0.6058,
     "zone": "Sell Tier 1",
     "tier": "sell1",
     "multiplier": null,
     "size_usd": null,
     "action": "Exit 5% of holdings",
     "components": {
-      "log_regression": 0.3892,
+      "log_regression": 0.3901,
       "ma200_multiple": 0.6807,
       "rsi14": 0.6999,
       "vol_adj_momentum": 0.7958
@@ -31618,14 +31618,14 @@
   {
     "date": "2026-09-23",
     "close": 114.99,
-    "composite_score": 0.5759,
+    "composite_score": 0.576,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3817,
+      "log_regression": 0.3821,
       "ma200_multiple": 0.6622,
       "rsi14": 0.6364,
       "vol_adj_momentum": 0.7472
@@ -31634,14 +31634,14 @@
   {
     "date": "2026-09-24",
     "close": 117.04,
-    "composite_score": 0.5835,
+    "composite_score": 0.5836,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3846,
+      "log_regression": 0.3851,
       "ma200_multiple": 0.6717,
       "rsi14": 0.6542,
       "vol_adj_momentum": 0.7504
@@ -31682,14 +31682,14 @@
   {
     "date": "2026-09-27",
     "close": 121.99,
-    "composite_score": 0.5904,
+    "composite_score": 0.5907,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3962,
+      "log_regression": 0.3971,
       "ma200_multiple": 0.6865,
       "rsi14": 0.6868,
       "vol_adj_momentum": 0.7137
@@ -31714,14 +31714,14 @@
   {
     "date": "2026-09-29",
     "close": 119.15,
-    "composite_score": 0.5743,
+    "composite_score": 0.5746,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3887,
+      "log_regression": 0.3896,
       "ma200_multiple": 0.6756,
       "rsi14": 0.6354,
       "vol_adj_momentum": 0.7113
@@ -31746,14 +31746,14 @@
   {
     "date": "2026-10-01",
     "close": 118.41,
-    "composite_score": 0.5723,
+    "composite_score": 0.5725,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3865,
+      "log_regression": 0.387,
       "ma200_multiple": 0.6687,
       "rsi14": 0.6202,
       "vol_adj_momentum": 0.7289
@@ -31762,14 +31762,14 @@
   {
     "date": "2026-10-02",
     "close": 118.65,
-    "composite_score": 0.5754,
+    "composite_score": 0.5756,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3868,
+      "log_regression": 0.3873,
       "ma200_multiple": 0.6693,
       "rsi14": 0.6232,
       "vol_adj_momentum": 0.7402
@@ -31778,14 +31778,14 @@
   {
     "date": "2026-10-03",
     "close": 119.62,
-    "composite_score": 0.5771,
+    "composite_score": 0.5772,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3906,
+      "log_regression": 0.3911,
       "ma200_multiple": 0.6739,
       "rsi14": 0.6355,
       "vol_adj_momentum": 0.7238
@@ -31858,14 +31858,14 @@
   {
     "date": "2026-10-08",
     "close": 109.62,
-    "composite_score": 0.4941,
+    "composite_score": 0.4942,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3609,
+      "log_regression": 0.3613,
       "ma200_multiple": 0.616,
       "rsi14": 0.4333,
       "vol_adj_momentum": 0.6356
@@ -31890,14 +31890,14 @@
   {
     "date": "2026-10-10",
     "close": 110.09,
-    "composite_score": 0.4979,
+    "composite_score": 0.4982,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3623,
+      "log_regression": 0.3632,
       "ma200_multiple": 0.619,
       "rsi14": 0.4448,
       "vol_adj_momentum": 0.6368
@@ -32002,14 +32002,14 @@
   {
     "date": "2026-10-17",
     "close": 103.47,
-    "composite_score": 0.449,
+    "composite_score": 0.4491,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.336,
+      "log_regression": 0.3364,
       "ma200_multiple": 0.5843,
       "rsi14": 0.3735,
       "vol_adj_momentum": 0.5529
@@ -32018,14 +32018,14 @@
   {
     "date": "2026-10-18",
     "close": 104.11,
-    "composite_score": 0.4284,
+    "composite_score": 0.4287,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3381,
+      "log_regression": 0.3389,
       "ma200_multiple": 0.5876,
       "rsi14": 0.3883,
       "vol_adj_momentum": 0.4274
@@ -32034,14 +32034,14 @@
   {
     "date": "2026-10-19",
     "close": 105.08,
-    "composite_score": 0.4265,
+    "composite_score": 0.4266,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3437,
+      "log_regression": 0.3441,
       "ma200_multiple": 0.5922,
       "rsi14": 0.4111,
       "vol_adj_momentum": 0.3795
@@ -32082,14 +32082,14 @@
   {
     "date": "2026-10-22",
     "close": 103.65,
-    "composite_score": 0.3739,
+    "composite_score": 0.374,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3352,
+      "log_regression": 0.3357,
       "ma200_multiple": 0.5799,
       "rsi14": 0.3961,
       "vol_adj_momentum": 0.1617
@@ -32114,14 +32114,14 @@
   {
     "date": "2026-10-24",
     "close": 102.38,
-    "composite_score": 0.3515,
+    "composite_score": 0.3518,
     "zone": "Stop \u2014 Hold",
     "tier": "hold",
     "multiplier": 0.0,
     "size_usd": 0.0,
     "action": "Accumulation done",
     "components": {
-      "log_regression": 0.3292,
+      "log_regression": 0.3301,
       "ma200_multiple": 0.5675,
       "rsi14": 0.3756,
       "vol_adj_momentum": 0.0962
@@ -32146,14 +32146,14 @@
   {
     "date": "2026-10-26",
     "close": 100.95,
-    "composite_score": 0.3254,
+    "composite_score": 0.3255,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.321,
+      "log_regression": 0.3214,
       "ma200_multiple": 0.5582,
       "rsi14": 0.352,
       "vol_adj_momentum": 0.0154
@@ -32226,14 +32226,14 @@
   {
     "date": "2026-10-31",
     "close": 95.54,
-    "composite_score": 0.2916,
+    "composite_score": 0.2917,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2926,
+      "log_regression": 0.293,
       "ma200_multiple": 0.5068,
       "rsi14": 0.3028,
       "vol_adj_momentum": 0.0097
@@ -32258,14 +32258,14 @@
   {
     "date": "2026-11-02",
     "close": 91.98,
-    "composite_score": 0.2651,
+    "composite_score": 0.2652,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2712,
+      "log_regression": 0.2716,
       "ma200_multiple": 0.4725,
       "rsi14": 0.2583,
       "vol_adj_momentum": 0.0018
@@ -32274,14 +32274,14 @@
   {
     "date": "2026-11-03",
     "close": 92.83,
-    "composite_score": 0.2747,
+    "composite_score": 0.2748,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2772,
+      "log_regression": 0.2777,
       "ma200_multiple": 0.4811,
       "rsi14": 0.2858,
       "vol_adj_momentum": 0.0009
@@ -32370,14 +32370,14 @@
   {
     "date": "2026-11-09",
     "close": 86.74,
-    "composite_score": 0.2547,
+    "composite_score": 0.2548,
     "zone": "Reduced Buy",
     "tier": "buy",
     "multiplier": 0.5,
     "size_usd": 5.0,
     "action": "Slow down",
     "components": {
-      "log_regression": 0.2555,
+      "log_regression": 0.2559,
       "ma200_multiple": 0.433,
       "rsi14": 0.2736,
       "vol_adj_momentum": 0.0114
@@ -32386,14 +32386,14 @@
   {
     "date": "2026-11-10",
     "close": 83.35,
-    "composite_score": 0.2361,
+    "composite_score": 0.2362,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2514,
+      "log_regression": 0.2519,
       "ma200_multiple": 0.3977,
       "rsi14": 0.2393,
       "vol_adj_momentum": 0.0039
@@ -32450,14 +32450,14 @@
   {
     "date": "2026-11-14",
     "close": 70.28,
-    "composite_score": 0.1683,
+    "composite_score": 0.1686,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2033,
+      "log_regression": 0.2042,
       "ma200_multiple": 0.2707,
       "rsi14": 0.147,
       "vol_adj_momentum": 0.0004
@@ -32466,14 +32466,14 @@
   {
     "date": "2026-11-15",
     "close": 72.77,
-    "composite_score": 0.19,
+    "composite_score": 0.1902,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2133,
+      "log_regression": 0.2137,
       "ma200_multiple": 0.2911,
       "rsi14": 0.2117,
       "vol_adj_momentum": 0.0013
@@ -32482,14 +32482,14 @@
   {
     "date": "2026-11-16",
     "close": 71.58,
-    "composite_score": 0.1845,
+    "composite_score": 0.1846,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2084,
+      "log_regression": 0.2088,
       "ma200_multiple": 0.2818,
       "rsi14": 0.2038,
       "vol_adj_momentum": 0.0017
@@ -32498,14 +32498,14 @@
   {
     "date": "2026-11-17",
     "close": 75.19,
-    "composite_score": 0.2147,
+    "composite_score": 0.2149,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2192,
+      "log_regression": 0.2197,
       "ma200_multiple": 0.314,
       "rsi14": 0.2909,
       "vol_adj_momentum": 0.0066
@@ -32514,14 +32514,14 @@
   {
     "date": "2026-11-18",
     "close": 73.64,
-    "composite_score": 0.2071,
+    "composite_score": 0.2073,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2165,
+      "log_regression": 0.2169,
       "ma200_multiple": 0.2977,
       "rsi14": 0.2769,
       "vol_adj_momentum": 0.0079
@@ -32546,14 +32546,14 @@
   {
     "date": "2026-11-20",
     "close": 68.88,
-    "composite_score": 0.1811,
+    "composite_score": 0.1814,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.1976,
+      "log_regression": 0.1984,
       "ma200_multiple": 0.2569,
       "rsi14": 0.2366,
       "vol_adj_momentum": 0.0022
@@ -32562,14 +32562,14 @@
   {
     "date": "2026-11-21",
     "close": 70.31,
-    "composite_score": 0.1941,
+    "composite_score": 0.1942,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.2027,
+      "log_regression": 0.2031,
       "ma200_multiple": 0.2729,
       "rsi14": 0.2711,
       "vol_adj_momentum": 0.0035
@@ -32594,14 +32594,14 @@
   {
     "date": "2026-11-23",
     "close": 72.03,
-    "composite_score": 0.2112,
+    "composite_score": 0.2113,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2108,
+      "log_regression": 0.2112,
       "ma200_multiple": 0.2892,
       "rsi14": 0.3137,
       "vol_adj_momentum": 0.0118
@@ -32626,14 +32626,14 @@
   {
     "date": "2026-11-25",
     "close": 70.47,
-    "composite_score": 0.2052,
+    "composite_score": 0.2054,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2032,
+      "log_regression": 0.2037,
       "ma200_multiple": 0.2781,
       "rsi14": 0.3085,
       "vol_adj_momentum": 0.0144
@@ -32690,14 +32690,14 @@
   {
     "date": "2026-11-29",
     "close": 71.39,
-    "composite_score": 0.2203,
+    "composite_score": 0.2204,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2076,
+      "log_regression": 0.2081,
       "ma200_multiple": 0.2897,
       "rsi14": 0.3489,
       "vol_adj_momentum": 0.0269
@@ -32706,14 +32706,14 @@
   {
     "date": "2026-11-30",
     "close": 72.57,
-    "composite_score": 0.2335,
+    "composite_score": 0.2337,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.2141,
+      "log_regression": 0.2145,
       "ma200_multiple": 0.3005,
       "rsi14": 0.3821,
       "vol_adj_momentum": 0.0352
@@ -32754,14 +32754,14 @@
   {
     "date": "2026-12-03",
     "close": 68.76,
-    "composite_score": 0.2065,
+    "composite_score": 0.2068,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.1951,
+      "log_regression": 0.196,
       "ma200_multiple": 0.2667,
       "rsi14": 0.3191,
       "vol_adj_momentum": 0.0386
@@ -32834,14 +32834,14 @@
   {
     "date": "2026-12-08",
     "close": 59.7,
-    "composite_score": 0.1747,
+    "composite_score": 0.1748,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.1662,
+      "log_regression": 0.1666,
       "ma200_multiple": 0.1839,
       "rsi14": 0.3046,
       "vol_adj_momentum": 0.048
@@ -32882,14 +32882,14 @@
   {
     "date": "2026-12-11",
     "close": 57.33,
-    "composite_score": 0.1693,
+    "composite_score": 0.1696,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.1482,
+      "log_regression": 0.1491,
       "ma200_multiple": 0.1672,
       "rsi14": 0.3096,
       "vol_adj_momentum": 0.0683
@@ -32898,14 +32898,14 @@
   {
     "date": "2026-12-12",
     "close": 57.11,
-    "composite_score": 0.1691,
+    "composite_score": 0.1693,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.1473,
+      "log_regression": 0.1477,
       "ma200_multiple": 0.1663,
       "rsi14": 0.3073,
       "vol_adj_momentum": 0.0726
@@ -32914,14 +32914,14 @@
   {
     "date": "2026-12-13",
     "close": 57.47,
-    "composite_score": 0.1756,
+    "composite_score": 0.1758,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.1498,
+      "log_regression": 0.1503,
       "ma200_multiple": 0.1706,
       "rsi14": 0.3163,
       "vol_adj_momentum": 0.0864
@@ -32946,14 +32946,14 @@
   {
     "date": "2026-12-15",
     "close": 54.89,
-    "composite_score": 0.162,
+    "composite_score": 0.1621,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.1307,
+      "log_regression": 0.1311,
       "ma200_multiple": 0.1523,
       "rsi14": 0.2868,
       "vol_adj_momentum": 0.104
@@ -32962,14 +32962,14 @@
   {
     "date": "2026-12-16",
     "close": 54.21,
-    "composite_score": 0.1575,
+    "composite_score": 0.1576,
     "zone": "Strong Buy",
     "tier": "buy",
     "multiplier": 1.5,
     "size_usd": 15.0,
     "action": "Accumulate",
     "components": {
-      "log_regression": 0.1246,
+      "log_regression": 0.1251,
       "ma200_multiple": 0.1501,
       "rsi14": 0.2791,
       "vol_adj_momentum": 0.1026
@@ -33026,14 +33026,14 @@
   {
     "date": "2026-12-20",
     "close": 59.5,
-    "composite_score": 0.2349,
+    "composite_score": 0.235,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.1649,
+      "log_regression": 0.1653,
       "ma200_multiple": 0.1954,
       "rsi14": 0.4237,
       "vol_adj_momentum": 0.2178
@@ -33041,18 +33041,34 @@
   },
   {
     "date": "2026-12-21",
-    "close": 59.33,
-    "composite_score": 0.2361,
+    "close": 58.03,
+    "composite_score": 0.221,
     "zone": "Buy",
     "tier": "buy",
     "multiplier": 1.0,
     "size_usd": 10.0,
     "action": "Normal DCA",
     "components": {
-      "log_regression": 0.1644,
-      "ma200_multiple": 0.1941,
-      "rsi14": 0.4206,
-      "vol_adj_momentum": 0.2298
+      "log_regression": 0.1553,
+      "ma200_multiple": 0.1816,
+      "rsi14": 0.3984,
+      "vol_adj_momentum": 0.2078
+    }
+  },
+  {
+    "date": "2026-12-22",
+    "close": 56.62,
+    "composite_score": 0.2053,
+    "zone": "Buy",
+    "tier": "buy",
+    "multiplier": 1.0,
+    "size_usd": 10.0,
+    "action": "Normal DCA",
+    "components": {
+      "log_regression": 0.1428,
+      "ma200_multiple": 0.1699,
+      "rsi14": 0.3752,
+      "vol_adj_momentum": 0.1888
     }
   }
 ]
